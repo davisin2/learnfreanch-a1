@@ -1,4 +1,4 @@
-# learnfreanch-a1
+# learnfrench-a1
 
 A React (Vite) website for French A1 course notes: 44 lessons arranged from **Easy → Medium → Hard**,
 with DELF A1-style quizzes, a mock DELF A1 exam, progress tracking, search and dark mode.
