@@ -1,0 +1,116 @@
+{
+  "lesson": "vowel-combinations",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Dans « voiture », « oi » se prononce…",
+      "options": ["wah", "oh", "oo", "eh"],
+      "answer": "wah",
+      "explanation": "oi = « wah » : moi, toi, trois, voiture, noir."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la combinaison de voyelles et sa prononciation.",
+      "hint": "Match the vowel combination with its pronunciation.",
+      "pairs": [
+        { "left": "ai (maison)", "right": "eh" },
+        { "left": "eau (bateau)", "right": "oh" },
+        { "left": "ou (rouge)", "right": "oo" },
+        { "left": "eu (bleu)", "right": "eu" }
+      ],
+      "explanation": "ai = eh, eau = oh, ou = oo, eu = eu (comme dans deux, jeudi)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez le mot qui a le même son que « beau ».",
+      "hint": "Choose the word with the same sound as « beau ».",
+      "prompt": "beau → ?",
+      "options": ["chaud", "bleu", "bouche", "bois"],
+      "answer": "chaud",
+      "explanation": "eau et au se prononcent tous les deux « oh » : beau, chaud."
+    },
+    {
+      "type": "truefalse",
+      "section": "langue",
+      "instruction": "Vrai ou faux ?",
+      "hint": "True or false?",
+      "statement": "Dans « pain », « main » et « train », « ain » est un son nasal.",
+      "answer": "vrai",
+      "explanation": "ain / aim = voyelle nasale : pain, main, demain, faim, train."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez aux questions.",
+      "hint": "Listen and answer the questions.",
+      "audio": "Ma sœur aime les fleurs. La voiture est rouge.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Phrase 1 : quel mot entendez-vous ?",
+          "options": ["sœur", "sur", "soir"],
+          "answer": "sœur",
+          "explanation": "On entend « eu » : sœur (œu = eu). soir = « wah »."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Phrase 2 : comment s'écrit le mot « vwah-tur » ?",
+          "options": ["voiture", "vwature", "vouature"],
+          "answer": "voiture",
+          "explanation": "Le son « wah » s'écrit oi : voiture."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la note et répondez aux questions.",
+      "hint": "Read the note and answer the questions.",
+      "document": {
+        "kind": "note",
+        "body": "Paul,\nLe gâteau est dans la cuisine.\nTon cadeau est sur la chaise.\nMaman"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Où est le gâteau ?",
+          "options": ["Dans la cuisine", "Dans la chambre", "Dans le jardin"],
+          "answer": "Dans la cuisine",
+          "explanation": "« Le gâteau est dans la cuisine. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le cadeau est sur la table.",
+          "answer": "faux",
+          "explanation": "« Ton cadeau est sur la chaise. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Dans « gâteau » et « cadeau », « eau » se prononce…",
+          "options": ["oh", "eh", "oo"],
+          "answer": "oh",
+          "explanation": "eau = « oh » : beau, bateau, cadeau, gâteau."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "Présentez-vous en lisant ces phrases à voix haute, avec votre prénom : « Bonjour, je m'appelle… J'aime le chocolat. J'habite dans une grande maison. Je vais à l'école en voiture. »",
+      "model": "Bonjour, je m'appelle Paul. J'aime le chocolat. J'habite dans une grande maison. Je vais à l'école en voiture.",
+      "checklist": [
+        "Je prononce « ou » comme « oo » (bonjour).",
+        "Je prononce « oi » comme « wah » (voiture).",
+        "Je prononce « ai » comme « eh » (maison, j'aime).",
+        "Je fais les sons nasals : an (grande), on (maison)."
+      ]
+    }
+  ]
+}

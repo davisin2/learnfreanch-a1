@@ -1,0 +1,118 @@
+{
+  "lesson": "countries-nationalities",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Maria habite à Madrid. Elle est ___.",
+      "options": ["espagnol", "espagnole", "Espagne", "espagnolle"],
+      "answer": "espagnole",
+      "explanation": "Maria est une femme → on ajoute -e : espagnole."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez la phrase.",
+      "hint": "Complete the sentence.",
+      "text": "Anna est ___ et elle parle ___.",
+      "blanks": [
+        { "options": ["allemand", "allemande", "Allemagne"], "answer": "allemande" },
+        { "options": ["allemand", "allemande", "Allemagne"], "answer": "allemand" }
+      ],
+      "explanation": "La nationalité s'accorde (elle est allemande) ; la langue est masculine (l'allemand)."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le pays et la langue.",
+      "hint": "Match the country with the language.",
+      "pairs": [
+        { "left": "le Brésil", "right": "portugais" },
+        { "left": "le Mexique", "right": "espagnol" },
+        { "left": "les Pays-Bas", "right": "néerlandais" }
+      ],
+      "explanation": "Au Brésil, on parle portugais ; au Mexique, espagnol ; aux Pays-Bas, néerlandais."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez aux questions.",
+      "hint": "Listen and answer the questions.",
+      "audio": "Bonjour ! Je m'appelle Julie. Je suis canadienne. J'habite à Montréal. Je parle français et anglais.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Julie est…",
+          "options": ["canadienne", "française", "américaine"],
+          "answer": "canadienne",
+          "explanation": "« Je suis canadienne. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Quelles langues parle Julie ?",
+          "options": ["Français et anglais", "Français et espagnol", "Anglais et allemand"],
+          "answer": "Français et anglais",
+          "explanation": "« Je parle français et anglais. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Sofia",
+        "to": "Ana",
+        "subject": "Ma classe de français",
+        "body": "Salut Ana !\nJe suis à Paris. Dans la classe de français, il y a une Italienne, deux Chinois, un Marocain et une Japonaise. Le professeur est belge. Il parle français et néerlandais.\nBisous,\nSofia"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le professeur est…",
+          "options": ["belge", "français", "marocain"],
+          "answer": "belge",
+          "explanation": "« Le professeur est belge. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Dans la classe, il y a deux étudiants chinois.",
+          "answer": "vrai",
+          "explanation": "« deux Chinois »."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez et complétez la fiche.",
+      "hint": "Read and complete the form.",
+      "document": {
+        "kind": "text",
+        "body": "Je m'appelle Lucas Silva. Je suis brésilien. J'habite à Rio. Je parle portugais et un peu de français."
+      },
+      "fields": [
+        { "label": "Nationalité", "accept": ["brésilien", "Brésilien"] },
+        { "label": "Langue maternelle", "accept": ["portugais", "le portugais"] }
+      ],
+      "explanation": "Lucas est brésilien ; au Brésil, on parle portugais."
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Exchanging information",
+      "prompt": "Vous rencontrez un étudiant étranger. Présentez-vous (pays, nationalité, langues) et posez-lui des questions.",
+      "model": "Bonjour ! Je m'appelle Ravi. Je suis indien, j'habite à Mumbai. Je parle hindi, anglais et un peu français. Et toi, tu es de quel pays ? Tu parles quelles langues ?",
+      "checklist": [
+        "Je dis ma nationalité au bon genre (indien / indienne).",
+        "Je dis les langues que je parle.",
+        "Je pose au moins une question."
+      ]
+    }
+  ]
+}

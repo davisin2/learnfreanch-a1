@@ -1,0 +1,115 @@
+{
+  "lesson": "physical-description",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec « est » ou « a ».",
+      "hint": "Complete with « est » (is) or « a » (has).",
+      "text": "Mon frère ___ brun et musclé. Il ___ les yeux verts et la peau mate.",
+      "blanks": [
+        { "options": ["est", "a"], "answer": "est" },
+        { "options": ["est", "a"], "answer": "a" }
+      ],
+      "explanation": "ÊTRE + couleur des cheveux / silhouette ; AVOIR + partie du corps (les yeux, la peau)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Elle a les cheveux ___.",
+      "options": ["longs", "longues", "long", "longue"],
+      "answer": "longs",
+      "explanation": "« les cheveux » est masculin pluriel → longs (même pour une femme)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Comment est ton frère ?" },
+        { "speaker": "B", "text": "Il est grand et mince. Il a les cheveux courts et les yeux bleus." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le frère est…",
+          "options": ["grand et mince", "petit et musclé", "de taille moyenne"],
+          "answer": "grand et mince",
+          "explanation": "« Il est grand et mince. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Il a les yeux…",
+          "options": ["bleus", "verts", "marron"],
+          "answer": "bleus",
+          "explanation": "« Il a les cheveux courts et les yeux bleus. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Nina",
+        "body": "Salut Tom ! Ma cousine Clara arrive à la gare à 15 heures. Elle est petite et brune. Elle a les cheveux longs et bouclés et les yeux noisette. Merci ! Nina"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Clara a les cheveux…",
+          "options": ["longs et bouclés", "courts et raides", "mi-longs et frisés"],
+          "answer": "longs et bouclés",
+          "explanation": "« Elle a les cheveux longs et bouclés. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Clara est grande.",
+          "answer": "faux",
+          "explanation": "« Elle est petite et brune. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Clara est mince.",
+          "answer": "nsp",
+          "explanation": "Le message ne parle pas de sa silhouette."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez la description et complétez la fiche.",
+      "hint": "Read the description and fill in the form.",
+      "document": {
+        "kind": "text",
+        "body": "Voici mon ami Karim. Il a 30 ans. Il est de taille moyenne et un peu fort. Il est roux. Il a les cheveux courts et frisés et les yeux verts."
+      },
+      "fields": [
+        { "label": "Taille", "accept": ["de taille moyenne", "taille moyenne", "moyenne", "moyen"] },
+        { "label": "Couleur des cheveux", "accept": ["roux", "les cheveux roux"] },
+        { "label": "Couleur des yeux", "accept": ["verts", "vert", "les yeux verts"] }
+      ],
+      "explanation": "« Il est de taille moyenne… Il est roux… les yeux verts. »"
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur demande : « Décrivez une personne de votre famille. » Parlez de sa taille, de sa silhouette, de ses cheveux et de ses yeux.",
+      "model": "Ma mère est petite et mince. Elle est brune. Elle a les cheveux longs et raides, les yeux marron et la peau mate. Elle est très élégante.",
+      "checklist": [
+        "J'utilise ÊTRE pour la taille, la silhouette et la couleur des cheveux (elle est grande, il est blond).",
+        "J'utilise AVOIR + les cheveux / les yeux / la peau.",
+        "J'accorde les adjectifs (les cheveux longs, elle est petite).",
+        "Je parle de trois choses ou plus."
+      ]
+    }
+  ]
+}

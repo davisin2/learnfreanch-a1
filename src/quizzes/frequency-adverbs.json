@@ -1,0 +1,110 @@
+{
+  "lesson": "frequency-adverbs",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Il ne boit ___ de café. (0 %)",
+      "options": ["jamais", "toujours", "souvent", "parfois"],
+      "answer": "jamais",
+      "explanation": "0 % = jamais, avec « ne » avant le verbe : il ne boit jamais de café."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez l'adverbe et sa traduction.",
+      "hint": "Match the adverb with its translation.",
+      "pairs": [
+        { "left": "toujours", "right": "always" },
+        { "left": "souvent", "right": "often" },
+        { "left": "rarement", "right": "rarely" },
+        { "left": "de temps en temps", "right": "from time to time" }
+      ],
+      "explanation": "Toujours (100 %) → souvent → parfois → rarement → jamais (0 %)."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Je", "mange", "souvent", "des", "fruits."],
+      "explanation": "Sujet + verbe + adverbe de fréquence + complément."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu fais du sport ?" },
+        { "speaker": "B", "text": "Oui, je fais souvent du sport. Je cours chaque matin." },
+        { "speaker": "A", "text": "Et tu regardes la télévision ?" },
+        { "speaker": "B", "text": "Non, je ne regarde jamais la télévision." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quand est-ce qu'il court ?",
+          "options": ["Chaque matin", "Chaque soir", "Le samedi"],
+          "answer": "Chaque matin",
+          "explanation": "« Je cours chaque matin. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Il regarde la télévision à quelle fréquence ?",
+          "options": ["Jamais", "Souvent", "Parfois"],
+          "answer": "Jamais",
+          "explanation": "« Je ne regarde jamais la télévision. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le document et répondez aux questions.",
+      "hint": "Read the document and answer the questions.",
+      "document": {
+        "kind": "text",
+        "title": "Ma semaine, par Léa",
+        "body": "Je travaille tous les jours. D'habitude, je prends le bus. Je vais parfois au cinéma avec mes amis. Je mange rarement au restaurant : c'est cher ! Le dimanche, je lis toujours un livre."
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Léa mange souvent au restaurant.",
+          "answer": "faux",
+          "explanation": "« Je mange rarement au restaurant. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "D'habitude, Léa prend…",
+          "options": ["le bus", "le train", "la voiture"],
+          "answer": "le bus",
+          "explanation": "« D'habitude, je prends le bus. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le dimanche, Léa fait du sport.",
+          "answer": "nsp",
+          "explanation": "Le texte dit seulement que le dimanche, elle lit toujours un livre."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur demande : « Tu fais du sport ? Tu regardes la télévision ? Tu lis des livres ? Tu cuisines ? » Répondez avec un adverbe de fréquence.",
+      "model": "Oui, je fais souvent du sport. Je regarde parfois la télévision. Je lis tous les jours. Je ne cuisine jamais : je mange rarement à la maison !",
+      "checklist": [
+        "J'utilise toujours, souvent, parfois, rarement ou jamais.",
+        "Je place l'adverbe après le verbe.",
+        "Avec jamais, j'utilise ne … jamais (je ne fais jamais de sport).",
+        "J'utilise aussi une expression : d'habitude, chaque jour, tous les jours…"
+      ]
+    }
+  ]
+}

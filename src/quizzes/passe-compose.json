@@ -1,0 +1,122 @@
+{
+  "lesson": "passe-compose",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec être ou avoir.",
+      "hint": "Complete with être or avoir.",
+      "text": "Hier, j'___ regardé un film. Marie ___ allée au marché. Ils ___ partis à 8 heures.",
+      "blanks": [
+        { "options": ["ai", "suis", "as"], "answer": "ai" },
+        { "options": ["a", "est", "es"], "answer": "est" },
+        { "options": ["ont", "sont", "êtes"], "answer": "sont" }
+      ],
+      "explanation": "regarder → avoir (j'ai regardé) ; aller et partir → être (elle est allée, ils sont partis)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Hier, Léa et Julie sont ___ à la maison.",
+      "options": ["restées", "resté", "restés", "restée"],
+      "answer": "restées",
+      "explanation": "Avec être, le participe s'accorde avec le sujet : féminin pluriel → -es (restées)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Ce matin, nous avons ___ le bus.",
+      "options": ["pris", "prendu", "prendre", "prit"],
+      "answer": "pris",
+      "explanation": "prendre → pris (participe passé irrégulier)."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Elle", "n'est", "pas", "venue", "hier."],
+      "explanation": "Négation : ne + auxiliaire + pas + participe passé. Elle → venue (accord avec être)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Qu'est-ce que tu as fait hier ?" },
+        { "speaker": "B", "text": "Le matin, je suis allée au marché. J'ai acheté des légumes." },
+        { "speaker": "B", "text": "Le soir, je suis rentrée à la maison et j'ai regardé un film." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le matin, elle est allée…",
+          "options": ["au marché", "au cinéma", "à l'école"],
+          "answer": "au marché",
+          "explanation": "« Le matin, je suis allée au marché. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Le soir, elle a…",
+          "options": ["regardé un film", "préparé le dîner", "fait du sport"],
+          "answer": "regardé un film",
+          "explanation": "« J'ai regardé un film. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Anna",
+        "to": "Léo",
+        "subject": "Mon samedi à Paris",
+        "body": "Salut Léo !\nSamedi, je suis allée à Paris avec ma sœur. Nous sommes parties tôt, à 7 heures. Nous avons visité le Louvre et nous avons mangé dans un petit restaurant. Nous sommes rentrées à 22 heures.\nBises,\nAnna"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Anna est allée à Paris seule.",
+          "answer": "faux",
+          "explanation": "Elle est allée à Paris avec sa sœur."
+        },
+        {
+          "type": "mcq",
+          "prompt": "À quelle heure sont-elles rentrées ?",
+          "options": ["À 22 heures", "À 7 heures", "À 12 heures"],
+          "answer": "À 22 heures",
+          "explanation": "« Nous sommes rentrées à 22 heures. » (7 heures = l'heure du départ.)"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Anna et sa sœur ont pris le train.",
+          "answer": "nsp",
+          "explanation": "Le courriel ne dit pas comment elles sont allées à Paris."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court (40–50 mots)",
+      "hint": "Short message (40–50 words)",
+      "prompt": "Écrivez un message à un(e) ami(e). Racontez votre week-end dernier : où êtes-vous allé(e) ? Qu'est-ce que vous avez fait ?",
+      "model": "Salut Sophie ! Samedi, je suis allée au parc avec mon frère. Nous avons joué au tennis et nous avons mangé une glace. Dimanche, je suis restée à la maison. J'ai lu un livre et j'ai regardé un film. Le soir, je me suis couchée tôt. Bises, Clara",
+      "checklist": [
+        "J'utilise avoir avec la plupart des verbes (j'ai mangé, nous avons joué).",
+        "J'utilise être avec aller, venir, rester, partir… et les verbes pronominaux.",
+        "J'accorde le participe passé avec être (je suis allée, nous sommes partis).",
+        "J'utilise des mots de temps (samedi, dimanche, le soir).",
+        "J'écris 40 à 50 mots."
+      ]
+    }
+  ]
+}

@@ -1,6 +1,57 @@
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #eef1f8;
+  --text: #1d2233;
+  --muted: #5d6478;
+  --border: #dde2ee;
+  --primary: #1f3fbf;
+  --primary-text: #ffffff;
+  --accent: #e63946;
+  --easy: #1f9d55;
+  --medium: #c98a00;
+  --hard: #d43d3d;
+  --mark: #ffe58a;
+  --shadow: 0 1px 3px rgb(20 30 60 / 8%), 0 4px 16px rgb(20 30 60 / 6%);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #11141c;
+  --surface: #1a1f2b;
+  --surface-2: #232a39;
+  --text: #e6e9f2;
+  --muted: #9aa3b8;
+  --border: #2f3748;
+  --primary: #7b97ff;
+  --primary-text: #0d1020;
+  --accent: #ff6b75;
+  --easy: #4ad48a;
+  --medium: #f2c14e;
+  --hard: #ff7a7a;
+  --mark: #6b5a12;
+  --shadow: 0 1px 3px rgb(0 0 0 / 40%);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  background: #f5f7fb;
-  color: #222;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--primary);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
 }

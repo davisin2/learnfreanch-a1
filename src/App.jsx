@@ -1,46 +1,74 @@
-import { useState } from 'react'
+import { useEffect } from 'react'
+import { Link, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import './App.css'
+import { useTheme } from './lib/theme.js'
+import Exam from './pages/Exam.jsx'
+import Home from './pages/Home.jsx'
+import Lesson from './pages/Lesson.jsx'
+import NotFound from './pages/NotFound.jsx'
+import Search from './pages/Search.jsx'
 
-const words = [
-  { fr: 'Bonjour', en: 'Hello / Good morning' },
-  { fr: 'Merci', en: 'Thank you' },
-  { fr: "S'il vous plaît", en: 'Please' },
-  { fr: 'Au revoir', en: 'Goodbye' },
-  { fr: 'Je m’appelle…', en: 'My name is…' },
-  { fr: 'Comment ça va ?', en: 'How are you?' },
-  { fr: 'Oui / Non', en: 'Yes / No' },
-  { fr: 'Excusez-moi', en: 'Excuse me' },
-]
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+  return null
+}
 
-function App() {
-  const [index, setIndex] = useState(0)
-  const [showAnswer, setShowAnswer] = useState(false)
-  const word = words[index]
-
-  const goTo = (next) => {
-    setIndex((next + words.length) % words.length)
-    setShowAnswer(false)
+function SearchBox() {
+  const navigate = useNavigate()
+  const onSubmit = (e) => {
+    e.preventDefault()
+    const q = new FormData(e.currentTarget).get('q').toString().trim()
+    navigate(q ? `/search?q=${encodeURIComponent(q)}` : '/search')
   }
-
   return (
-    <main className="app">
-      <h1>Learn French A1 🇫🇷</h1>
-      <p className="subtitle">Tap the card to reveal the meaning</p>
-
-      <button className="card" onClick={() => setShowAnswer((s) => !s)}>
-        <span className="french">{word.fr}</span>
-        {showAnswer && <span className="english">{word.en}</span>}
-      </button>
-
-      <div className="controls">
-        <button onClick={() => goTo(index - 1)}>← Précédent</button>
-        <span>
-          {index + 1} / {words.length}
-        </span>
-        <button onClick={() => goTo(index + 1)}>Suivant →</button>
-      </div>
-    </main>
+    <form className="search-box" role="search" onSubmit={onSubmit}>
+      <input name="q" type="search" placeholder="Search lessons…" aria-label="Search lessons" />
+    </form>
   )
 }
 
-export default App
+export default function App() {
+  const [theme, toggleTheme] = useTheme()
+
+  return (
+    <>
+      <ScrollToTop />
+      <header className="site-header">
+        <Link to="/" className="brand">
+          <span aria-hidden="true">🇫🇷</span> Learn French A1
+        </Link>
+        <nav className="nav">
+          <NavLink to="/" end>
+            Roadmap
+          </NavLink>
+          <NavLink to="/exam">Examen</NavLink>
+          <NavLink to="/search">Search</NavLink>
+        </nav>
+        <SearchBox />
+        <button
+          className="icon-button"
+          onClick={toggleTheme}
+          aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+          title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+        >
+          {theme === 'dark' ? '☀️' : '🌙'}
+        </button>
+      </header>
+
+      <main className="container">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/lesson/:id" element={<Lesson />} />
+          <Route path="/search" element={<Search />} />
+          <Route path="/exam" element={<Exam />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+
+      <footer className="site-footer">Bon courage ! · French A1 course notes</footer>
+    </>
+  )
+}

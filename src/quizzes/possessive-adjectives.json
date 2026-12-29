@@ -1,0 +1,114 @@
+{
+  "lesson": "possessive-adjectives",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec mon, ma ou mes.",
+      "hint": "Complete with mon, ma or mes (my).",
+      "text": "Voici ___ frère, ___ sœur et ___ parents.",
+      "blanks": [
+        { "options": ["mon", "ma", "mes"], "answer": "mon" },
+        { "options": ["mon", "ma", "mes"], "answer": "ma" },
+        { "options": ["mon", "ma", "mes"], "answer": "mes" }
+      ],
+      "explanation": "frère (m) → mon ; sœur (f) → ma ; parents (pluriel) → mes."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Tu vas à ___ école ?",
+      "options": ["ton", "ta", "tes", "t'"],
+      "answer": "ton",
+      "explanation": "« école » est féminin mais commence par une voyelle → ton école."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Paul et Léa habitent avec ___ enfants.",
+      "options": ["leurs", "leur", "ses", "vos"],
+      "answer": "leurs",
+      "explanation": "Ils (Paul et Léa) + nom pluriel (enfants) → leurs."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Comment s'appelle ta mère ?" },
+        { "speaker": "B", "text": "Ma mère s'appelle Anne. Elle est professeure." },
+        { "speaker": "A", "text": "Et ton père ?" },
+        { "speaker": "B", "text": "Mon père s'appelle Marc. Il est médecin." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La mère s'appelle…",
+          "options": ["Anne", "Marc", "Léa"],
+          "answer": "Anne",
+          "explanation": "« Ma mère s'appelle Anne. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Qui est médecin ?",
+          "options": ["Le père", "La mère", "Le frère"],
+          "answer": "Le père",
+          "explanation": "« Mon père s'appelle Marc. Il est médecin. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Chloé",
+        "to": "Emma",
+        "subject": "Vacances",
+        "body": "Chère Emma,\nJe suis chez mes grands-parents. Leur maison est grande et leur jardin est très joli. Ma cousine Léa est ici aussi. Son chat s'appelle Minou.\nBisous,\nChloé"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La maison des grands-parents est…",
+          "options": ["grande", "petite", "vieille"],
+          "answer": "grande",
+          "explanation": "« Leur maison est grande. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Minou est le chat de Chloé.",
+          "answer": "faux",
+          "explanation": "« Son chat » = le chat de Léa, la cousine."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Chloé a un frère.",
+          "answer": "nsp",
+          "explanation": "Le message ne parle pas d'un frère."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Posez des questions à l'examinateur sur sa famille et ses goûts. Utilisez ton, ta, tes ou votre, vos.",
+      "model": "Comment s'appelle votre mère ? Quelle est votre ville ? Votre maison est grande ? Quels sont vos plats préférés ? Comment s'appellent vos enfants ?",
+      "checklist": [
+        "Je pose quatre questions ou plus.",
+        "Je choisis le possessif selon le nom : votre (singulier), vos (pluriel).",
+        "J'utilise « vous » avec l'examinateur.",
+        "Avant une voyelle, j'utilise mon / ton / son (ton amie, ton école)."
+      ]
+    }
+  ]
+}

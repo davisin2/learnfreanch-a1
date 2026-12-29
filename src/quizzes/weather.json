@@ -1,0 +1,102 @@
+{
+  "lesson": "weather",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Il ___ beau aujourd'hui.",
+      "options": ["fait", "est", "a", "y a"],
+      "answer": "fait",
+      "explanation": "On dit « il fait beau, il fait chaud, il fait froid »."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez la phrase.",
+      "hint": "Complete the sentence.",
+      "text": "En hiver, il ___ froid et il ___ souvent.",
+      "blanks": [
+        { "options": ["fait", "est", "a"], "answer": "fait" },
+        { "options": ["neige", "fait neige", "y a neige"], "answer": "neige" }
+      ],
+      "explanation": "il fait froid ; il neige (verbe neiger), comme il pleut."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez l'expression et sa traduction.",
+      "hint": "Match the expression with its translation.",
+      "pairs": [
+        { "left": "Il pleut.", "right": "It is raining." },
+        { "left": "Il y a du vent.", "right": "It is windy." },
+        { "left": "Il y a du brouillard.", "right": "It is foggy." },
+        { "left": "Il fait chaud.", "right": "It is hot." }
+      ],
+      "explanation": "Il fait + adjectif ; il y a du / des + nom ; il pleut, il neige."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez la météo et répondez aux questions.",
+      "hint": "Listen to the weather forecast and answer the questions.",
+      "audio": "Bonjour ! Voici la météo. Aujourd'hui, à Paris, il pleut et il fait froid. À Nice, il y a du soleil et il fait chaud.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quel temps fait-il à Paris ?",
+          "options": ["Il pleut et il fait froid.", "Il y a du soleil et il fait chaud.", "Il neige et il y a du vent."],
+          "answer": "Il pleut et il fait froid.",
+          "explanation": "« À Paris, il pleut et il fait froid. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "À Nice, il fait beau.",
+          "answer": "vrai",
+          "explanation": "« À Nice, il y a du soleil et il fait chaud. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la carte postale et répondez aux questions.",
+      "hint": "Read the postcard and answer the questions.",
+      "document": {
+        "kind": "text",
+        "title": "Carte postale",
+        "body": "Chère maman,\nJe suis à la montagne avec Paul. Il neige beaucoup et il fait très froid, mais l'après-midi, il y a du soleil. C'est super !\nBisous,\nClara"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "C'est probablement quelle saison ?",
+          "options": ["L'hiver", "L'été", "Le printemps"],
+          "answer": "L'hiver",
+          "explanation": "Il neige et il fait très froid : c'est l'hiver."
+        },
+        {
+          "type": "truefalse",
+          "statement": "À la montagne, il fait chaud.",
+          "answer": "faux",
+          "explanation": "« il fait très froid »."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message",
+      "prompt": "Vous êtes en vacances. Écrivez une carte postale à un ami (40 mots environ) : où vous êtes, la saison et le temps qu'il fait.",
+      "model": "Salut Marc ! Je suis à Goa avec ma sœur. C'est l'été. Il fait beau et très chaud, il y a du soleil tous les jours. Le soir, il y a un peu de vent. C'est génial ! À bientôt, Anna",
+      "checklist": [
+        "Je salue et je signe.",
+        "Je dis la saison (l'été, l'hiver…).",
+        "J'utilise « il fait + adjectif » et « il y a du / des… ».",
+        "J'utilise « il pleut » ou « il neige » si besoin."
+      ]
+    }
+  ]
+}

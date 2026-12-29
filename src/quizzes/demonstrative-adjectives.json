@@ -1,0 +1,109 @@
+{
+  "lesson": "demonstrative-adjectives",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec ce, cet, cette ou ces.",
+      "hint": "Complete with ce, cet, cette or ces.",
+      "text": "J'aime ___ livre, ___ hôtel et ___ maison.",
+      "blanks": [
+        { "options": ["ce", "cet", "cette", "ces"], "answer": "ce" },
+        { "options": ["ce", "cet", "cette", "ces"], "answer": "cet" },
+        { "options": ["ce", "cet", "cette", "ces"], "answer": "cette" }
+      ],
+      "explanation": "livre (m) → ce ; hôtel (m, h muet) → cet ; maison (f) → cette."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "___ étudiants sont français.",
+      "options": ["Ces", "Ce", "Cet", "Cette"],
+      "answer": "Ces",
+      "explanation": "Nom pluriel (masculin ou féminin) → ces."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Cet", "ami", "est", "très", "sympathique."],
+      "explanation": "« ami » est masculin et commence par une voyelle → cet ami."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour monsieur. Combien coûte ce stylo bleu ?" },
+        { "speaker": "B", "text": "Ce stylo coûte deux euros." },
+        { "speaker": "A", "text": "Et ces cahiers ?" },
+        { "speaker": "B", "text": "Ces cahiers coûtent cinq euros." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le stylo coûte…",
+          "options": ["deux euros", "cinq euros", "dix euros"],
+          "answer": "deux euros",
+          "explanation": "« Ce stylo coûte deux euros. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "La cliente demande le prix d'un stylo rouge.",
+          "answer": "faux",
+          "explanation": "Elle demande le prix de « ce stylo bleu »."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Ana",
+        "body": "Salut Max ! Je suis à Nice. Cet hôtel est très moderne. Cette chambre est petite mais jolie. Ce quartier est calme. À bientôt ! Ana"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La chambre est…",
+          "options": ["petite mais jolie", "grande et moderne", "vieille"],
+          "answer": "petite mais jolie",
+          "explanation": "« Cette chambre est petite mais jolie. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "L'hôtel est moderne.",
+          "answer": "vrai",
+          "explanation": "« Cet hôtel est très moderne. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "L'hôtel est cher.",
+          "answer": "nsp",
+          "explanation": "Le message ne donne pas le prix de l'hôtel."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Dialogue simulé",
+      "hint": "Role-play",
+      "prompt": "Vous êtes dans un magasin. Montrez trois ou quatre objets et demandez le prix. L'examinateur est le vendeur.",
+      "model": "Bonjour madame. Combien coûte ce livre ? Et cette affiche ? J'aime aussi cet agenda. Et ces stylos, ils coûtent combien ? Merci, au revoir !",
+      "checklist": [
+        "Je salue et je dis merci.",
+        "J'utilise ce, cet, cette et ces.",
+        "J'utilise cet devant un nom masculin qui commence par une voyelle ou un h muet.",
+        "Je demande le prix (Combien coûte… ?)."
+      ]
+    }
+  ]
+}

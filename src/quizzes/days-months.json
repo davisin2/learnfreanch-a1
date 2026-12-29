@@ -1,0 +1,119 @@
+{
+  "lesson": "days-months",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Après samedi, c'est…",
+      "options": ["dimanche", "lundi", "vendredi", "mardi"],
+      "answer": "dimanche",
+      "explanation": "… vendredi, samedi, dimanche."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le bon mois.",
+      "hint": "Complete with the correct month.",
+      "text": "Après janvier, c'est ___. Avant avril, c'est ___. Avant décembre, c'est ___.",
+      "blanks": [
+        { "options": ["février", "mars", "juin"], "answer": "février" },
+        { "options": ["mai", "mars", "août"], "answer": "mars" },
+        { "options": ["octobre", "novembre", "septembre"], "answer": "novembre" }
+      ],
+      "explanation": "janvier → février ; mars → avril ; novembre → décembre."
+    },
+    {
+      "type": "truefalse",
+      "section": "langue",
+      "instruction": "Vrai ou faux ?",
+      "hint": "True or false?",
+      "statement": "Janvier est après février.",
+      "answer": "faux",
+      "explanation": "Janvier est le premier mois : il est avant février."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Salut Léa ! On se voit mercredi ?" },
+        { "speaker": "B", "text": "Oui, mercredi. Et ton anniversaire, c'est quand ?" },
+        { "speaker": "A", "text": "C'est le huit mars." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Ils se voient quel jour ?",
+          "options": ["Mercredi", "Mardi", "Vendredi"],
+          "answer": "Mercredi",
+          "explanation": "« On se voit mercredi ? — Oui, mercredi. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "L'anniversaire de la personne A, c'est le…",
+          "options": ["8 mars", "18 mars", "8 mai"],
+          "answer": "8 mars",
+          "explanation": "« C'est le huit mars. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez l'affiche et répondez aux questions.",
+      "hint": "Read the sign and answer the questions.",
+      "document": {
+        "kind": "sign",
+        "title": "Bibliothèque municipale",
+        "body": "Lundi : fermé\nDu mardi au samedi : ouvert\nDimanche : fermé\nFermeture annuelle : tout le mois d'août"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "La bibliothèque est ouverte le lundi.",
+          "answer": "faux",
+          "explanation": "« Lundi : fermé »."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Quel mois la bibliothèque est-elle fermée ?",
+          "options": ["En août", "En avril", "En juillet"],
+          "answer": "En août",
+          "explanation": "« Fermeture annuelle : tout le mois d'août »."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez et complétez la fiche.",
+      "hint": "Read and fill in the form.",
+      "document": {
+        "kind": "text",
+        "body": "Je m'appelle Julien. Je suis né le premier janvier deux mille. Mon cours de français est le jeudi."
+      },
+      "fields": [
+        { "label": "Mois de naissance", "accept": ["janvier"] },
+        { "label": "Jour du cours", "accept": ["jeudi", "le jeudi"] }
+      ],
+      "explanation": "Né le premier (1er) janvier ; cours le jeudi. En français, les jours et les mois s'écrivent en minuscules."
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message",
+      "prompt": "Écrivez un message à un(e) ami(e) pour l'inviter à votre anniversaire. Donnez le jour et la date (40 à 50 mots).",
+      "model": "Salut Emma ! Ça va ? Mon anniversaire, c'est le mardi 14 juillet. On fait une fête à la maison le samedi 18 juillet. Tu viens ? Mon frère et ma sœur sont là aussi. Réponds-moi avant vendredi, s'il te plaît. À bientôt ! Rahul",
+      "checklist": [
+        "Je salue et je prends congé (Salut ! / À bientôt !).",
+        "J'écris la date : le + jour + nombre + mois (le mardi 14 juillet).",
+        "J'écris les jours et les mois en minuscules.",
+        "J'écris entre 40 et 50 mots."
+      ]
+    }
+  ]
+}

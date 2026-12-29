@@ -1,0 +1,124 @@
+{
+  "lesson": "imperative",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Mettez la phrase à l'impératif. Choisissez la bonne réponse.",
+      "hint": "Put the sentence in the imperative. Choose the correct answer.",
+      "prompt": "Tu écoutes le professeur. → ___ le professeur !",
+      "options": ["Écoute", "Écoutes", "Tu écoutes", "Écouter"],
+      "answer": "Écoute",
+      "explanation": "Pas de pronom sujet à l'impératif, et les verbes en -ER perdent le « s » avec tu : Écoute !"
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Le professeur parle à la classe. Complétez.",
+      "hint": "The teacher speaks to the class. Complete.",
+      "text": "Les enfants, ___ votre livre et ___ le texte !",
+      "blanks": [
+        { "options": ["ouvre", "ouvrez", "ouvrons"], "answer": "ouvrez" },
+        { "options": ["lis", "lisez", "lisons"], "answer": "lisez" }
+      ],
+      "explanation": "On parle à plusieurs personnes (votre livre) → forme vous : Ouvrez… Lisez…"
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Vous êtes toujours en retard ! ___ à l'heure demain !",
+      "options": ["Soyez", "Êtes", "Sois", "Soyons"],
+      "answer": "Soyez",
+      "explanation": "Être est irrégulier : sois, soyons, soyez. Ici on dit « vous » → Soyez."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Ne", "mange", "pas", "ici."],
+      "explanation": "Impératif négatif : Ne + verbe + pas."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la phrase et sa traduction.",
+      "hint": "Match the sentence with its translation.",
+      "pairs": [
+        { "left": "Prenons un café.", "right": "Let's have a coffee." },
+        { "left": "Bois beaucoup d'eau.", "right": "Drink plenty of water." },
+        { "left": "Attendez !", "right": "Wait!" }
+      ],
+      "explanation": "La forme nous = « Let's… » ; tu et vous = un ordre ou un conseil."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Excusez-moi, madame. La gare, s'il vous plaît ?" },
+        { "speaker": "B", "text": "Tournez à gauche, puis continuez tout droit. La gare est devant vous." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "D'abord, l'homme doit…",
+          "options": ["tourner à gauche", "tourner à droite", "prendre le bus"],
+          "answer": "tourner à gauche",
+          "explanation": "« Tournez à gauche. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Ensuite, il doit…",
+          "options": ["continuer tout droit", "attendre", "tourner à gauche encore"],
+          "answer": "continuer tout droit",
+          "explanation": "« Puis continuez tout droit. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le panneau et répondez aux questions.",
+      "hint": "Read the sign and answer the questions.",
+      "document": {
+        "kind": "sign",
+        "title": "Bibliothèque municipale",
+        "body": "Bienvenue !\nParlez doucement.\nNe mangez pas dans la salle.\nNe buvez pas près des livres.\nFermez la porte, s'il vous plaît."
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "On peut manger dans la salle.",
+          "answer": "faux",
+          "explanation": "« Ne mangez pas dans la salle. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Dans la bibliothèque, il faut…",
+          "options": ["parler doucement", "ouvrir la porte", "boire de l'eau"],
+          "answer": "parler doucement",
+          "explanation": "« Parlez doucement. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court (40–50 mots)",
+      "hint": "Short message (40–50 words)",
+      "prompt": "Votre ami(e) va habiter chez vous ce week-end. Vous n'êtes pas là. Laissez-lui une note avec des instructions et des conseils.",
+      "model": "Salut Marc ! Bienvenue chez moi. Les clés sont sur la table. Prends un café dans la cuisine et mange les fruits. Ferme la fenêtre le soir. Ne regarde pas la télévision trop tard et ne fais pas de bruit après dix heures. Repose-toi bien ! À dimanche, Léa",
+      "checklist": [
+        "Je salue et je signe la note.",
+        "J'utilise l'impératif sans pronom sujet (Prends, Ferme…).",
+        "Les verbes en -ER n'ont pas de « s » avec tu (Mange, Ferme).",
+        "J'utilise au moins une phrase négative (Ne… pas).",
+        "J'écris 40 à 50 mots."
+      ]
+    }
+  ]
+}

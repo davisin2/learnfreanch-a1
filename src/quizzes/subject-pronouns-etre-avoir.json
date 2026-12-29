@@ -1,0 +1,117 @@
+{
+  "lesson": "subject-pronouns-etre-avoir",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "___ sommes amis.",
+      "options": ["Nous", "Vous", "Ils", "Je"],
+      "answer": "Nous",
+      "explanation": "« sommes » va avec « nous » : nous sommes."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec être ou avoir.",
+      "hint": "Complete with être or avoir.",
+      "text": "Je ___ professeur. Tu ___ un chat. Elles ___ françaises.",
+      "blanks": [
+        { "options": ["suis", "es", "est"], "answer": "suis" },
+        { "options": ["as", "a", "es"], "answer": "as" },
+        { "options": ["sont", "ont", "êtes"], "answer": "sont" }
+      ],
+      "explanation": "je suis ; tu as ; elles sont (être). Attention : elles ont = avoir."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le pronom et sa traduction.",
+      "hint": "Match the pronoun with its translation.",
+      "pairs": [
+        { "left": "Ils", "right": "They (masculine / mixed)" },
+        { "left": "Elles", "right": "They (feminine)" },
+        { "left": "Vous", "right": "You (formal / plural)" }
+      ],
+      "explanation": "ils = groupe masculin ou mixte, elles = groupe féminin, vous = formel ou pluriel."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in order.",
+      "words": ["Nous", "avons", "des", "stylos."],
+      "explanation": "Sujet + verbe + article + nom : Nous avons des stylos."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu as un chien ?" },
+        { "speaker": "B", "text": "Non, j'ai un chat. Ma sœur a une voiture." },
+        { "speaker": "A", "text": "Et vous êtes étudiants ?" },
+        { "speaker": "B", "text": "Oui, nous sommes étudiants." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La personne B a…",
+          "options": ["un chat", "un chien", "une voiture"],
+          "answer": "un chat",
+          "explanation": "« Non, j'ai un chat. » C'est sa sœur qui a une voiture."
+        },
+        {
+          "type": "truefalse",
+          "statement": "La personne B est professeur.",
+          "answer": "faux",
+          "explanation": "« Oui, nous sommes étudiants. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Marc",
+        "to": "Julie",
+        "subject": "Bonjour !",
+        "body": "Bonjour Julie,\nJe suis Marc, ton nouveau voisin. Je suis étudiant. J'ai un chien, il est très gentil. Ma femme et moi, nous avons une petite maison.\nÀ bientôt !\nMarc"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Marc est…",
+          "options": ["étudiant", "professeur", "médecin"],
+          "answer": "étudiant",
+          "explanation": "« Je suis étudiant. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Marc a un chat.",
+          "answer": "faux",
+          "explanation": "« J'ai un chien. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "Parlez de vous et d'un(e) ami(e). Utilisez être et avoir (3 ou 4 phrases).",
+      "model": "Je suis étudiante. J'ai un chat. Mon ami s'appelle Rahul. Il est professeur et il a une voiture. Nous sommes amis.",
+      "checklist": [
+        "J'utilise le bon pronom sujet (je, il, elle, nous…).",
+        "Je conjugue être : je suis, il est, nous sommes…",
+        "Je conjugue avoir : j'ai, il a, nous avons…",
+        "Je fais l'élision : j'ai (pas « je ai »)."
+      ]
+    }
+  ]
+}

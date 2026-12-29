@@ -1,0 +1,108 @@
+{
+  "lesson": "alphabet",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Quelle lettre se prononce « Zhee » ?",
+      "options": ["J", "G", "I", "Y"],
+      "answer": "J",
+      "explanation": "J = « Zhee ». Attention : G = « Zhay » et I = « Ee »."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Comment se prononce la lettre E en français ?",
+      "options": ["Uh", "Ee", "Ay"],
+      "answer": "Uh",
+      "explanation": "E = « Uh ». « Ee » est la lettre I, « Ay » ressemble au son de « é »."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la lettre et sa prononciation.",
+      "hint": "Match the letter with its pronunciation.",
+      "pairs": [
+        { "left": "R", "right": "Air" },
+        { "left": "Q", "right": "Koo" },
+        { "left": "W", "right": "Doo-bluh-vay" },
+        { "left": "Y", "right": "Ee-grek" }
+      ],
+      "explanation": "R, Q, W et Y sonnent très différemment de l'anglais : Air, Koo, Doo-bluh-vay, Ee-grek."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez les lettres et répondez aux questions.",
+      "hint": "Listen to the letters and answer the questions.",
+      "audio": "Série un : G, J, R. Série deux : U, W, Y.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Série un : quelles lettres entendez-vous ?",
+          "options": ["G, J, R", "J, G, R", "G, I, R"],
+          "answer": "G, J, R",
+          "explanation": "On entend « Zhay, Zhee, Air » = G, J, R."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Série deux : quelles lettres entendez-vous ?",
+          "options": ["U, W, Y", "O, W, I", "U, V, Y"],
+          "answer": "U, W, Y",
+          "explanation": "On entend « Oo, Doo-bluh-vay, Ee-grek » = U, W, Y."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la note et répondez aux questions.",
+      "hint": "Read the note and answer the questions.",
+      "document": {
+        "kind": "note",
+        "title": "Wifi",
+        "body": "Code wifi : W Y J G Q"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La première lettre du code se dit…",
+          "options": ["Doo-bluh-vay", "Vay", "Oo"],
+          "answer": "Doo-bluh-vay",
+          "explanation": "La première lettre est W = « Doo-bluh-vay »."
+        },
+        {
+          "type": "mcq",
+          "prompt": "La troisième lettre du code se dit…",
+          "options": ["Zhee", "Zhay", "Ee-grek"],
+          "answer": "Zhee",
+          "explanation": "La troisième lettre est J = « Zhee » (G = « Zhay »)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "La dernière lettre du code se dit…",
+          "options": ["Koo", "Kah", "Kyoo"],
+          "answer": "Koo",
+          "explanation": "La dernière lettre est Q = « Koo ». K = « Kah »."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur vous demande d'épeler votre prénom et votre nom. Épelez-les lettre par lettre.",
+      "model": "Mon prénom : J, U, L, I, E. Mon nom : R, O, U, X.",
+      "checklist": [
+        "Je dis chaque lettre avec la prononciation française.",
+        "Je fais attention à R, U, J, G, Q, W, Y.",
+        "Je ne confonds pas E (« Uh ») et I (« Ee »)."
+      ]
+    }
+  ]
+}

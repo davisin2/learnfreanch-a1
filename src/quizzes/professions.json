@@ -1,0 +1,110 @@
+{
+  "lesson": "professions",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Marie est ___. (chanteur)",
+      "options": ["chanteur", "chanteuse", "chanteure", "chantrice"],
+      "answer": "chanteuse",
+      "explanation": "-eur → -euse : un chanteur, une chanteuse."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le masculin et le féminin.",
+      "hint": "Match the masculine and feminine forms.",
+      "pairs": [
+        { "left": "un acteur", "right": "une actrice" },
+        { "left": "un cuisinier", "right": "une cuisinière" },
+        { "left": "un médecin", "right": "une médecin" }
+      ],
+      "explanation": "-teur → -trice ; -ier → -ière ; médecin ne change pas."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour Thomas ! Que faites-vous dans la vie ?" },
+        { "speaker": "B", "text": "Je suis journaliste. Et vous, Claire ?" },
+        { "speaker": "A", "text": "Moi, je suis ingénieure." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quelle est la profession de Thomas ?",
+          "options": ["Journaliste", "Ingénieur", "Professeur"],
+          "answer": "Journaliste",
+          "explanation": "Thomas dit : « Je suis journaliste. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Claire est…",
+          "options": ["ingénieure", "médecin", "avocate"],
+          "answer": "ingénieure",
+          "explanation": "« Moi, je suis ingénieure. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez l'annonce et répondez aux questions.",
+      "hint": "Read the ad and answer the questions.",
+      "document": {
+        "kind": "ad",
+        "title": "Offre d'emploi",
+        "body": "Le restaurant Le Petit Lyon cherche un serveur ou une serveuse et un cuisinier ou une cuisinière.\nDu mardi au samedi, de 18 h à 23 h.\nTél. : 04 72 15 36 80"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le restaurant cherche…",
+          "options": ["un serveur et un cuisinier", "un vendeur et un directeur", "un médecin et un avocat"],
+          "answer": "un serveur et un cuisinier",
+          "explanation": "« un serveur ou une serveuse et un cuisinier ou une cuisinière »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le travail est le lundi.",
+          "answer": "faux",
+          "explanation": "C'est « du mardi au samedi »."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez et complétez la fiche.",
+      "hint": "Read and complete the form.",
+      "document": {
+        "kind": "text",
+        "body": "Bonjour ! Je m'appelle Karim Benali. J'ai 34 ans. Je suis cuisinier dans un restaurant à Paris."
+      },
+      "fields": [
+        { "label": "Nom", "accept": ["Benali"] },
+        { "label": "Prénom", "accept": ["Karim"] },
+        { "label": "Âge", "accept": ["34", "34 ans", "trente-quatre ans", "trente-quatre"] },
+        { "label": "Profession", "accept": ["cuisinier", "un cuisinier"] }
+      ],
+      "explanation": "Nom = Benali, prénom = Karim, 34 ans, profession = cuisinier."
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur demande : « Que faites-vous dans la vie ? » Présentez-vous : nom, âge, profession, ville.",
+      "model": "Je m'appelle Priya. J'ai vingt-six ans. Je suis ingénieure. J'habite à Bangalore. Mon père est médecin et ma mère est professeure.",
+      "checklist": [
+        "Je dis mon nom et mon âge.",
+        "J'utilise « Je suis + profession » sans article (Je suis ingénieur).",
+        "J'utilise la forme féminine si besoin (ingénieure, avocate…)."
+      ]
+    }
+  ]
+}

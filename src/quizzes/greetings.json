@@ -1,0 +1,115 @@
+{
+  "lesson": "greetings",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Le matin, vous rencontrez votre professeure. Vous dites :",
+      "options": ["Bonjour Madame !", "Salut !", "Bonne nuit !", "Coucou !"],
+      "answer": "Bonjour Madame !",
+      "explanation": "Avec un professeur, on est formel : « Bonjour Madame ». Salut et Coucou sont informels."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez l'expression et sa traduction.",
+      "hint": "Match the expression with its translation.",
+      "pairs": [
+        { "left": "À demain !", "right": "See you tomorrow!" },
+        { "left": "Bonne soirée !", "right": "Have a good evening!" },
+        { "left": "De rien.", "right": "You're welcome." },
+        { "left": "Excusez-moi.", "right": "Excuse me." }
+      ],
+      "explanation": "Revoyez les tableaux « Salutations » et « Congé » de la leçon."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez les dialogues.",
+      "hint": "Complete the dialogues.",
+      "text": "Formel : Comment ___-vous ? Informel : Ça va bien, et ___ ?",
+      "blanks": [
+        { "options": ["allez", "va", "vas"], "answer": "allez" },
+        { "options": ["toi", "vous", "tu"], "answer": "toi" }
+      ],
+      "explanation": "Formel : Comment allez-vous ? Informel : Et toi ?"
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in order.",
+      "words": ["Je", "vais", "bien,", "merci."],
+      "explanation": "« Je vais bien, merci. » répond à « Comment allez-vous ? »."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonsoir Madame Martin. Comment allez-vous ?" },
+        { "speaker": "B", "text": "Bonsoir Paul. Je vais bien, merci. Et vous ?" },
+        { "speaker": "A", "text": "Très bien, merci. Bonne soirée !" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "C'est quel moment de la journée ?",
+          "options": ["Le soir", "Le matin", "La nuit"],
+          "answer": "Le soir",
+          "explanation": "Ils disent « Bonsoir » et « Bonne soirée »."
+        },
+        {
+          "type": "mcq",
+          "prompt": "La situation est…",
+          "options": ["formelle", "informelle"],
+          "answer": "formelle",
+          "explanation": "Ils disent « vous », « Madame » et « Comment allez-vous ? »."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Riya",
+        "body": "Coucou Rahul ! Merci beaucoup pour le cadeau ! À demain à l'école. Bonne nuit ! Riya"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Riya dit merci à Rahul.",
+          "answer": "vrai",
+          "explanation": "« Merci beaucoup pour le cadeau ! »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Riya et Rahul se voient…",
+          "options": ["demain", "lundi", "ce soir"],
+          "answer": "demain",
+          "explanation": "« À demain à l'école. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Dialogue simulé",
+      "hint": "Role-play",
+      "prompt": "Le soir, vous rencontrez votre nouvelle voisine, Madame Dubois, pour la première fois. Saluez-la, présentez-vous, demandez comment elle va et dites au revoir.",
+      "model": "Bonsoir Madame. Je m'appelle Anjali. Enchantée ! Comment allez-vous ? … Très bien, merci. Au revoir Madame, bonne soirée !",
+      "checklist": [
+        "Je dis « Bonsoir » (c'est le soir).",
+        "J'utilise « vous » (situation formelle).",
+        "Je dis « Enchanté(e) » pour une première rencontre.",
+        "Je prends congé : Au revoir, bonne soirée !"
+      ]
+    }
+  ]
+}

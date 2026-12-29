@@ -1,0 +1,111 @@
+{
+  "lesson": "comparative",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Paul mesure 1,80 m. Marc mesure 1,70 m. Paul est ___ Marc.",
+      "options": ["plus grand que", "moins grand que", "aussi grand que"],
+      "answer": "plus grand que",
+      "explanation": "Paul est plus grand : plus + adjectif + que."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez les phrases.",
+      "hint": "Complete the sentences.",
+      "text": "Ce gâteau est ___ que l'autre. Elle chante ___ que moi. J'ai ___ livres que toi.",
+      "blanks": [
+        { "options": ["meilleur", "plus bon", "mieux"], "answer": "meilleur" },
+        { "options": ["mieux", "meilleur", "plus bien"], "answer": "mieux" },
+        { "options": ["plus de", "plus", "plus des"], "answer": "plus de" }
+      ],
+      "explanation": "bon → meilleur (adjectif) ; bien → mieux (adverbe) ; avec un nom : plus de + nom + que."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Sophie", "est", "aussi", "gentille", "que", "sa", "sœur."],
+      "explanation": "Égalité : aussi + adjectif + que."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu préfères le café ou le thé ?" },
+        { "speaker": "B", "text": "Le thé. Pour moi, le thé est meilleur que le café." },
+        { "speaker": "A", "text": "Et ton chien, il est grand ?" },
+        { "speaker": "B", "text": "Non, il est moins grand que mon chat !" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Pour la personne B, le thé est…",
+          "options": ["meilleur que le café", "moins bon que le café", "aussi bon que le café"],
+          "answer": "meilleur que le café",
+          "explanation": "« Le thé est meilleur que le café. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le chien est plus grand que le chat.",
+          "answer": "faux",
+          "explanation": "« Il est moins grand que mon chat. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Raj",
+        "to": "Anita",
+        "subject": "Paris !",
+        "body": "Salut Anita,\nParis est plus petit que Bangalore, mais c'est aussi beau ! Ici, il fait moins chaud. Le café est plus cher que chez nous. Et les Français parlent plus vite que moi !\nÀ bientôt,\nRaj"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Selon Raj, Paris est…",
+          "options": ["plus petit que Bangalore", "plus grand que Bangalore", "aussi grand que Bangalore"],
+          "answer": "plus petit que Bangalore",
+          "explanation": "« Paris est plus petit que Bangalore. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "À Paris, le café est moins cher.",
+          "answer": "faux",
+          "explanation": "« Le café est plus cher que chez nous. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Raj travaille à Paris.",
+          "answer": "nsp",
+          "explanation": "Le courriel ne dit pas pourquoi Raj est à Paris."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Comparez : le chat et le chien, l'été et l'hiver, le café et le thé, le français et l'anglais.",
+      "model": "Le chien est plus grand que le chat. L'été est plus chaud que l'hiver. Pour moi, le thé est meilleur que le café. Le français est moins facile que l'anglais, mais il est aussi beau !",
+      "checklist": [
+        "J'utilise plus … que, moins … que et aussi … que.",
+        "J'accorde l'adjectif avec le premier nom.",
+        "J'utilise meilleur (bon) ou mieux (bien) correctement.",
+        "Je fais quatre phrases."
+      ]
+    }
+  ]
+}

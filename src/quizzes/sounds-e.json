@@ -1,0 +1,115 @@
+{
+  "lesson": "sounds-e",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez le mot avec le son [ɛ] (è ouvert).",
+      "hint": "Choose the word with the open [ɛ] sound.",
+      "prompt": "Quel mot a le son [ɛ] ?",
+      "options": ["père", "café", "bébé", "nez"],
+      "answer": "père",
+      "explanation": "père = [ɛ] ouvert. café, bébé, nez = [e] fermé."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez le mot avec le son [e] (é fermé).",
+      "hint": "Choose the word with the closed [e] sound.",
+      "prompt": "Quel mot a le son [e] ?",
+      "options": ["parler", "frère", "très", "elle"],
+      "answer": "parler",
+      "explanation": "La terminaison -er de « parler » = [e]. frère, très, elle = [ɛ]."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le mot et sa voyelle nasale.",
+      "hint": "Match the word with its nasal vowel.",
+      "pairs": [
+        { "left": "pain", "right": "[ɛ̃]" },
+        { "left": "enfant", "right": "[ɑ̃]" },
+        { "left": "bon", "right": "[ɔ̃]" }
+      ],
+      "explanation": "ain/in = [ɛ̃] ; an/en = [ɑ̃] ; on/om = [ɔ̃]."
+    },
+    {
+      "type": "truefalse",
+      "section": "langue",
+      "instruction": "Vrai ou faux ?",
+      "hint": "True or false?",
+      "statement": "Dans la phrase « Alex est cool. », il y a une voyelle nasale.",
+      "answer": "faux",
+      "explanation": "Il n'y a pas de an, en, on, in… dans cette phrase : pas de voyelle nasale."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez aux questions.",
+      "hint": "Listen and answer the questions.",
+      "audio": "Mon frère mange du pain au café.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Dans « frère », on entend le son…",
+          "options": ["[ɛ]", "[e]", "[ɑ̃]"],
+          "answer": "[ɛ]",
+          "explanation": "frère = è ouvert [ɛ], comme père et mère."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Quel mot avec une voyelle nasale entendez-vous ?",
+          "options": ["pain", "main", "bon"],
+          "answer": "pain",
+          "explanation": "« du pain » : ain = [ɛ̃]."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Élodie",
+        "body": "Salut ! Mon père et ma mère sont au café, près de la maison. Viens vite ! Élodie"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Les parents d'Élodie sont à la maison.",
+          "answer": "faux",
+          "explanation": "Ils sont au café, près de la maison."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Dans le message, quel mot a le son [e] ?",
+          "options": ["café", "père", "mère"],
+          "answer": "café",
+          "explanation": "café = é fermé [e]. père et mère = è ouvert [ɛ]."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Le mot « maison » se termine par le son nasal…",
+          "options": ["[ɔ̃]", "[ɑ̃]", "[ɛ̃]"],
+          "answer": "[ɔ̃]",
+          "explanation": "maison → meh-zoh̃ : on = [ɔ̃]."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "Présentez votre famille en trois phrases (père, mère, frère). Faites attention aux sons [e] et [ɛ].",
+      "model": "Mon père est médecin. Ma mère est gentille. Mon frère s'appelle Léo.",
+      "checklist": [
+        "Je prononce père, mère, frère avec un [ɛ] ouvert.",
+        "Je prononce médecin, Léo, café avec un [e] fermé (bouche presque souriante).",
+        "Je fais les voyelles nasales (mon, gentille, médecin)."
+      ]
+    }
+  ]
+}

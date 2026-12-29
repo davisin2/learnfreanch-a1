@@ -1,0 +1,107 @@
+{
+  "lesson": "food",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Je bois ___ eau.",
+      "options": ["du", "de la", "de l'", "des"],
+      "answer": "de l'",
+      "explanation": "« eau » commence par une voyelle → de l'eau."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec du, de la, de l' ou des.",
+      "hint": "Complete with du, de la, de l' or des.",
+      "text": "Au déjeuner, je mange ___ pain, ___ salade et ___ pommes.",
+      "blanks": [
+        { "options": ["du", "de la", "de l'", "des"], "answer": "du" },
+        { "options": ["du", "de la", "de l'", "des"], "answer": "de la" },
+        { "options": ["du", "de la", "de l'", "des"], "answer": "des" }
+      ],
+      "explanation": "le pain (m) → du ; la salade (f) → de la ; les pommes (pl) → des."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le repas et sa traduction.",
+      "hint": "Match the meal with its translation.",
+      "pairs": [
+        { "left": "le petit-déjeuner", "right": "breakfast" },
+        { "left": "le déjeuner", "right": "lunch" },
+        { "left": "le goûter", "right": "afternoon snack" }
+      ],
+      "explanation": "Attention : le déjeuner = lunch, le petit-déjeuner = breakfast."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour madame. Qu'est-ce que vous voulez ?" },
+        { "speaker": "B", "text": "Bonjour. Je voudrais un thé et une crêpe au chocolat, s'il vous plaît." },
+        { "speaker": "A", "text": "Très bien, madame." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Où est la femme ?",
+          "options": ["Au café", "À l'hôpital", "À l'école"],
+          "answer": "Au café",
+          "explanation": "Elle commande à boire et à manger : elle est au café."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Elle commande…",
+          "options": ["un thé et une crêpe", "un café et un gâteau", "un jus d'orange et une tarte"],
+          "answer": "un thé et une crêpe",
+          "explanation": "« Je voudrais un thé et une crêpe au chocolat. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le menu et répondez aux questions.",
+      "hint": "Read the menu and answer the questions.",
+      "document": {
+        "kind": "ad",
+        "title": "Restaurant Le Jardin : menu du jour, 15 €",
+        "body": "Entrée : salade de tomates\nPlat principal : riz et curry de légumes\nDessert : tarte aux pommes ou glace au chocolat\nBoissons : eau, jus d'orange ou thé"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quel est le plat principal ?",
+          "options": ["Riz et curry de légumes", "Salade de tomates", "Tarte aux pommes"],
+          "answer": "Riz et curry de légumes",
+          "explanation": "« Plat principal : riz et curry de légumes »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le menu du jour coûte 15 euros.",
+          "answer": "vrai",
+          "explanation": "« menu du jour, 15 € »."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Dialogue simulé",
+      "hint": "Role-play",
+      "prompt": "Vous êtes au restaurant. Le serveur demande : « Qu'est-ce que vous voulez manger ? » Commandez une entrée, un plat, un dessert et une boisson.",
+      "model": "Bonjour monsieur. Je voudrais une salade de tomates, puis du riz avec un curry de légumes. Comme dessert, une glace au chocolat. Et de l'eau, s'il vous plaît. Merci !",
+      "checklist": [
+        "Je salue et je dis merci.",
+        "J'utilise « Je voudrais… s'il vous plaît ».",
+        "Je commande une entrée, un plat principal, un dessert et une boisson.",
+        "J'utilise du, de la, de l' ou des correctement."
+      ]
+    }
+  ]
+}

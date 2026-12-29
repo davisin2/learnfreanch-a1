@@ -1,0 +1,108 @@
+{
+  "lesson": "verb-groups",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Nous ___ nos devoirs. (finir)",
+      "options": ["finissons", "finisons", "finissez", "finons"],
+      "answer": "finissons",
+      "explanation": "2e groupe : nous + -issons → nous finissons."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Conjuguez les verbes au présent.",
+      "hint": "Conjugate the verbs in the present tense.",
+      "text": "Je ___ français, nous ___ un livre et elles ___ au marché.",
+      "blanks": [
+        { "options": ["parle", "parles", "parlent"], "answer": "parle" },
+        { "options": ["choisissons", "choisisons", "choisissez"], "answer": "choisissons" },
+        { "options": ["allent", "vont", "va"], "answer": "vont" }
+      ],
+      "explanation": "je parle (1er groupe) ; nous choisissons (2e groupe) ; elles vont (aller est irrégulier)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Quel verbe est du 3e groupe ?",
+      "options": ["finir", "choisir", "partir", "parler"],
+      "answer": "partir",
+      "explanation": "partir finit en -ir mais fait « nous partons » (pas -issons) : 3e groupe."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the correct order.",
+      "words": ["Vous", "prenez", "le", "bus", "à", "huit", "heures."],
+      "explanation": "Sujet + verbe + complément : vous prenez (prendre)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez aux questions.",
+      "hint": "Listen and answer the questions.",
+      "audio": "Je m'appelle Léo. J'habite à Lyon. Je travaille dans un restaurant. Le soir, je finis à dix heures et je prends le bus.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Léo finit à quelle heure ?",
+          "options": ["À dix heures", "À deux heures", "À six heures"],
+          "answer": "À dix heures",
+          "explanation": "« je finis à dix heures »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Léo prend le métro.",
+          "answer": "faux",
+          "explanation": "« je prends le bus »."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Léa",
+        "body": "Salut Emma ! Samedi, nous partons à la plage. Paul et Marc viennent aussi. Nous prenons le train à 9 h. Tu viens ? Léa"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Comment vont-ils à la plage ?",
+          "options": ["En train", "En bus", "En voiture"],
+          "answer": "En train",
+          "explanation": "« Nous prenons le train à 9 h. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Paul va à la plage samedi.",
+          "answer": "vrai",
+          "explanation": "« Paul et Marc viennent aussi. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message",
+      "prompt": "Écrivez un message à un ami (40 mots environ) pour décrire votre journée. Utilisez des verbes des trois groupes.",
+      "model": "Salut Hugo ! Le matin, je prends le bus et je travaille au bureau. Je finis à cinq heures. Le soir, je regarde la télévision ou je lis un livre. Le samedi, je vais au marché avec ma sœur. Et toi ? À bientôt !",
+      "checklist": [
+        "J'utilise des verbes en -er (travailler, regarder…).",
+        "J'utilise un verbe du 2e groupe (finir, choisir…).",
+        "J'utilise des verbes irréguliers (aller, prendre, lire…).",
+        "Je vérifie les terminaisons (-e, -es, -e, -ons, -ez, -ent)."
+      ]
+    }
+  ]
+}

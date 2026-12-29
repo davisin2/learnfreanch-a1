@@ -1,0 +1,115 @@
+{
+  "lesson": "vouloir-devoir-pouvoir",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Nous ___ voyager en France.",
+      "options": ["voulons", "voulez", "veulent", "veux"],
+      "answer": "voulons",
+      "explanation": "vouloir : nous voulons."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec devoir ou pouvoir au présent.",
+      "hint": "Complete with devoir or pouvoir in the present tense.",
+      "text": "Tu ___ étudier, c'est important. Elle ___ venir demain.",
+      "blanks": [
+        { "options": ["dois", "doit", "devons"], "answer": "dois" },
+        { "options": ["peux", "peut", "peuvent"], "answer": "peut" }
+      ],
+      "explanation": "tu dois (devoir) ; elle peut (pouvoir)."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the correct order.",
+      "words": ["Je", "veux", "apprendre", "le", "français."],
+      "explanation": "Sujet + vouloir conjugué + infinitif."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne traduction.",
+      "hint": "Choose the correct translation.",
+      "prompt": "« Vous devez partir maintenant. »",
+      "options": ["You must leave now.", "You can leave now.", "You want to leave now."],
+      "answer": "You must leave now.",
+      "explanation": "devoir = obligation (must / have to)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu veux boire un café ?" },
+        { "speaker": "B", "text": "Non merci, je ne peux pas. Je dois partir maintenant. Je travaille à deux heures." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Pourquoi B ne boit-il pas de café ?",
+          "options": ["Il doit partir.", "Il n'aime pas le café.", "Il veut dormir."],
+          "answer": "Il doit partir.",
+          "explanation": "« Je dois partir maintenant. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "B travaille à deux heures.",
+          "answer": "vrai",
+          "explanation": "« Je travaille à deux heures. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Hugo",
+        "body": "Salut Inès ! Ce soir, je veux aller au cinéma. Tu veux venir ? Je ne peux pas avant 20 h : je dois travailler. Nous pouvons manger au restaurant après le film. Hugo"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Ce soir, Hugo veut aller…",
+          "options": ["au cinéma", "au restaurant", "au travail"],
+          "answer": "au cinéma",
+          "explanation": "« je veux aller au cinéma »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Hugo est libre à 18 h.",
+          "answer": "faux",
+          "explanation": "« Je ne peux pas avant 20 h : je dois travailler. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Inès aime le cinéma.",
+          "answer": "nsp",
+          "explanation": "Le message ne dit pas si Inès aime le cinéma."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message",
+      "prompt": "Répondez au message de Hugo (40 mots environ). Dites si vous voulez venir, ce que vous devez faire et à quelle heure vous pouvez venir.",
+      "model": "Salut Hugo ! Merci, je veux bien venir au cinéma. Mais je dois finir mes devoirs, alors je ne peux pas avant 20 h 30. Est-ce que nous pouvons voir le film de 21 h ? Après, je veux manger une pizza ! À ce soir, Inès",
+      "checklist": [
+        "J'utilise vouloir, devoir et pouvoir + infinitif.",
+        "Je conjugue bien les verbes (je veux, je dois, je peux, nous pouvons).",
+        "Je salue et je signe mon message."
+      ]
+    }
+  ]
+}

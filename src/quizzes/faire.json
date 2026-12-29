@@ -1,0 +1,115 @@
+{
+  "lesson": "faire",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Je fais ___ natation.",
+      "options": ["du", "de la", "de l'", "des"],
+      "answer": "de la",
+      "explanation": "« la natation » est féminin → de la."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec du, de la, de l' ou des.",
+      "hint": "Complete with du, de la, de l' or des.",
+      "text": "Tu fais ___ vélo, nous faisons ___ escalade et ils font ___ arts martiaux.",
+      "blanks": [
+        { "options": ["du", "de la", "de l'", "des"], "answer": "du" },
+        { "options": ["du", "de la", "de l'", "des"], "answer": "de l'" },
+        { "options": ["du", "de la", "de l'", "des"], "answer": "des" }
+      ],
+      "explanation": "le vélo (m) → du ; l'escalade (voyelle) → de l' ; les arts martiaux (pl) → des."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne forme du verbe faire.",
+      "hint": "Choose the correct form of the verb faire.",
+      "prompt": "Vous ___ du yoga ?",
+      "options": ["faites", "faisez", "fais", "font"],
+      "answer": "faites",
+      "explanation": "Faire est irrégulier : vous faites (pas « faisez »)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Mettez la phrase à la forme négative.",
+      "hint": "Put the sentence in the negative.",
+      "prompt": "Elle fait de la musique. → Elle ne fait pas ___ musique.",
+      "options": ["de la", "de", "du", "la"],
+      "answer": "de",
+      "explanation": "À la forme négative : du / de la / de l' / des → de (d')."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Léa, qu'est-ce que tu fais le samedi ?" },
+        { "speaker": "B", "text": "Le matin, je fais du tennis. L'après-midi, je fais de la danse." },
+        { "speaker": "A", "text": "Et Paul ?" },
+        { "speaker": "B", "text": "Paul fait du judo." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le samedi matin, Léa fait…",
+          "options": ["du tennis", "de la danse", "du judo"],
+          "answer": "du tennis",
+          "explanation": "« Le matin, je fais du tennis. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Paul fait…",
+          "options": ["du judo", "du vélo", "de la natation"],
+          "answer": "du judo",
+          "explanation": "« Paul fait du judo. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez l'affiche et répondez aux questions.",
+      "hint": "Read the poster and answer the questions.",
+      "document": {
+        "kind": "ad",
+        "title": "Club Sport Plus",
+        "body": "Natation : lundi et mercredi, 18 h\nYoga : samedi, 10 h\nÉquitation : dimanche, 9 h\nPrix : 30 € par mois"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quel jour est le cours de yoga ?",
+          "options": ["Le samedi", "Le lundi", "Le dimanche"],
+          "answer": "Le samedi",
+          "explanation": "« Yoga : samedi, 10 h »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le club coûte 30 euros par mois.",
+          "answer": "vrai",
+          "explanation": "« Prix : 30 € par mois »."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur demande : « Quels sports et quelles activités faites-vous ? » Répondez avec 3 activités et une activité que vous ne faites pas.",
+      "model": "Je fais du yoga le matin. Le samedi, je fais du vélo avec des amis. Je fais aussi de la musique. Je ne fais pas de natation.",
+      "checklist": [
+        "J'utilise le verbe faire bien conjugué.",
+        "J'utilise du, de la, de l' ou des selon le nom.",
+        "À la forme négative, j'utilise « pas de / pas d' »."
+      ]
+    }
+  ]
+}

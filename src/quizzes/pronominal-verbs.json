@@ -1,0 +1,113 @@
+{
+  "lesson": "pronominal-verbs",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le bon pronom réfléchi.",
+      "hint": "Complete with the correct reflexive pronoun.",
+      "text": "Je ___ réveille à 7 heures. Tu ___ couches à 22 heures. Elle ___ habille.",
+      "blanks": [
+        { "options": ["me", "te", "se", "nous"], "answer": "me" },
+        { "options": ["me", "te", "se", "vous"], "answer": "te" },
+        { "options": ["se", "s'", "me", "te"], "answer": "s'" }
+      ],
+      "explanation": "je → me ; tu → te ; elle → se, et se devient s' devant une voyelle ou un h muet (elle s'habille)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Nous nous ___ à 6 heures.",
+      "options": ["levons", "lève", "levez", "lèvent"],
+      "answer": "levons",
+      "explanation": "se lever : nous nous levons (sans accent grave avec nous et vous)."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Je", "ne", "me", "lève", "pas", "tôt."],
+      "explanation": "Négation : ne + pronom réfléchi + verbe + pas → Je ne me lève pas tôt."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le verbe et sa traduction.",
+      "hint": "Match the verb with its translation.",
+      "pairs": [
+        { "left": "se brosser les dents", "right": "to brush one's teeth" },
+        { "left": "se dépêcher", "right": "to hurry" },
+        { "left": "se reposer", "right": "to rest" }
+      ],
+      "explanation": "Revoyez le tableau « Common Pronominal Verbs » de la leçon."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez aux questions.",
+      "hint": "Listen and answer the questions.",
+      "audio": "Le matin, je me réveille à six heures et demie. Je me douche et je m'habille. Le soir, je me promène et je me couche à onze heures.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La personne se réveille à…",
+          "options": ["6 h 30", "6 h 15", "7 h 30"],
+          "answer": "6 h 30",
+          "explanation": "« Je me réveille à six heures et demie. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Le soir, la personne se couche à…",
+          "options": ["23 h", "22 h", "21 h"],
+          "answer": "23 h",
+          "explanation": "« Je me couche à onze heures » (du soir) = 23 h."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Chloé",
+        "to": "Inès",
+        "subject": "Ma nouvelle routine",
+        "body": "Salut Inès !\nMaintenant, je travaille dans un hôtel. Je me lève à cinq heures, je me dépêche et je prends le bus. L'après-midi, je me repose. Le soir, je me promène avec mon chien.\nBisous,\nChloé"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Chloé se lève à cinq heures.",
+          "answer": "vrai",
+          "explanation": "« Je me lève à cinq heures. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "L'après-midi, Chloé…",
+          "options": ["se repose", "se promène", "se couche"],
+          "answer": "se repose",
+          "explanation": "« L'après-midi, je me repose. » Elle se promène le soir."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur vous demande : « Décrivez une journée normale. À quelle heure vous levez-vous ? Que faites-vous le matin et le soir ? »",
+      "model": "Je me réveille à six heures et je me lève à six heures et quart. Je me douche, je m'habille et je prends le petit-déjeuner. Le soir, je me promène, je regarde la télévision et je me couche à dix heures.",
+      "checklist": [
+        "J'utilise au moins 4 verbes pronominaux (se lever, se doucher, s'habiller…).",
+        "J'utilise le bon pronom (me, m' devant une voyelle).",
+        "Je donne des heures (à six heures…).",
+        "J'utilise des mots de temps (le matin, ensuite, le soir, enfin)."
+      ]
+    }
+  ]
+}

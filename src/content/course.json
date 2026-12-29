@@ -1,0 +1,484 @@
+[
+  {
+    "id": "easy",
+    "title": "Easy",
+    "subtitle": "Débutant: sounds, greetings, numbers & first words",
+    "modules": [
+      {
+        "title": "Sounds & spelling",
+        "lessons": [
+          {
+            "id": "alphabet",
+            "number": 1,
+            "title": "L'alphabet (The French alphabet)",
+            "summary": "Letter names and the tricky letters R, U, J, G, Q, W, Y.",
+            "sources": [
+              "Class slides"
+            ]
+          },
+          {
+            "id": "accents",
+            "number": 2,
+            "title": "Les accents (French accents)",
+            "summary": "é, è, ê, ç, ë/ï/ü and how an accent can change the meaning of a word.",
+            "sources": [
+              "Les accents en français.docx",
+              "Class slides"
+            ]
+          },
+          {
+            "id": "vowel-combinations",
+            "number": 3,
+            "title": "Vowel combinations",
+            "summary": "How ai, ei, au, eau, ou, oi… are pronounced.",
+            "sources": [
+              "vowel combination.docx"
+            ]
+          },
+          {
+            "id": "sounds-e",
+            "number": 4,
+            "title": "Les sons [e] et [ɛ]",
+            "summary": "Closed \"é\" vs open \"è\" sounds.",
+            "sources": [
+              "les sons du francais.docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hello & introductions",
+        "lessons": [
+          {
+            "id": "greetings",
+            "number": 5,
+            "title": "Les salutations (Greetings & politeness)",
+            "summary": "Saying hello, goodbye, please and thank you, formal vs informal.",
+            "sources": [
+              "Les salutations et expressions de politesse.docx",
+              "Salutations et Congé.docx",
+              "Class slides"
+            ]
+          },
+          {
+            "id": "subject-pronouns-etre-avoir",
+            "number": 6,
+            "title": "Pronoms sujets + Être & Avoir",
+            "summary": "je, tu, il… and the two most important verbs: to be and to have.",
+            "sources": [
+              "Class slides"
+            ]
+          },
+          {
+            "id": "introduce-yourself",
+            "number": 7,
+            "title": "Se présenter (Introducing yourself)",
+            "summary": "Name, age, nationality, job, address and phone number.",
+            "sources": [
+              "Class slides",
+              "Quel est votre nom  → Mon nom est Dupont.docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Numbers, dates & time",
+        "lessons": [
+          {
+            "id": "numbers",
+            "number": 8,
+            "title": "Les nombres (Numbers 1–100 and beyond)",
+            "summary": "Counting to 100, big numbers and saying years.",
+            "sources": [
+              "French Numbers 1–100.docx",
+              "Class slides"
+            ]
+          },
+          {
+            "id": "days-months",
+            "number": 9,
+            "title": "Les jours et les mois (Days & months)",
+            "summary": "Days of the week, months of the year and practice.",
+            "sources": [
+              ", Numbers, Days & Months practice.docx",
+              "Class slides"
+            ]
+          },
+          {
+            "id": "telling-time",
+            "number": 10,
+            "title": "L'heure (Telling time)",
+            "summary": "Quelle heure est-il ? o'clock, quarter past, half past…",
+            "sources": [
+              "French Lesson Telling Time (L'heure).docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Nouns & articles",
+        "lessons": [
+          {
+            "id": "articles",
+            "number": 11,
+            "title": "Les articles (le, un, du…)",
+            "summary": "Definite, indefinite and partitive articles.",
+            "sources": [
+              "Class slides"
+            ]
+          },
+          {
+            "id": "plurals",
+            "number": 12,
+            "title": "Le pluriel (Plurals)",
+            "summary": "Regular -s plurals and irregular -aux, -eaux, -x forms.",
+            "sources": [
+              "plurals (-s).docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Everyday vocabulary",
+        "lessons": [
+          {
+            "id": "daily-vocabulary",
+            "number": 13,
+            "title": "Daily-use vocabulary",
+            "summary": "Fruits, vegetables, household, kitchen & bathroom items, daily sentences.",
+            "sources": [
+              "French Vocabulary – Daily Use.docx"
+            ]
+          },
+          {
+            "id": "food",
+            "number": 14,
+            "title": "Les aliments (Food)",
+            "summary": "Fruits, vegetables, dairy, grains, Indian dishes, drinks, desserts and meals.",
+            "sources": [
+              "les aliments food vocab.docx"
+            ]
+          },
+          {
+            "id": "weather",
+            "number": 15,
+            "title": "La météo (Weather)",
+            "summary": "Il fait beau, il pleut, il y a du soleil…",
+            "sources": [
+              "weather-related vocabulary.docx"
+            ]
+          },
+          {
+            "id": "professions",
+            "number": 16,
+            "title": "Les professions (Jobs)",
+            "summary": "Masculine and feminine forms of professions.",
+            "sources": [
+              "Professions en français.docx"
+            ]
+          },
+          {
+            "id": "countries-nationalities",
+            "number": 17,
+            "title": "Pays, nationalités et langues",
+            "summary": "Countries, nationalities (m/f) and languages.",
+            "sources": [
+              "Les Pays, les Nationalités.docx"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medium",
+    "title": "Medium",
+    "subtitle": "Intermédiaire: present-tense verbs, describing, places & quantities",
+    "modules": [
+      {
+        "title": "Verbs in the present",
+        "lessons": [
+          {
+            "id": "verb-groups",
+            "number": 18,
+            "title": "Les 3 groupes de verbes",
+            "summary": "-ER, -IR and irregular verbs in the present tense.",
+            "sources": [
+              "1st, 2nd and 3rd Groups 🇫🇷.docx"
+            ]
+          },
+          {
+            "id": "negation",
+            "number": 19,
+            "title": "La négation (Negative sentences)",
+            "summary": "ne … pas with être, avoir (pas de) and regular verbs.",
+            "sources": [
+              "La négation (Negative Sentences).docx"
+            ]
+          },
+          {
+            "id": "questions",
+            "number": 20,
+            "title": "Poser des questions (Questions)",
+            "summary": "Intonation, est-ce que, inversion and question words.",
+            "sources": [
+              "interrogative sentence.docx"
+            ]
+          },
+          {
+            "id": "faire",
+            "number": 21,
+            "title": "Le verbe faire + du / de la",
+            "summary": "Talking about sports and leisure activities.",
+            "sources": [
+              "Le verbe faire.docx"
+            ]
+          },
+          {
+            "id": "vouloir-devoir-pouvoir",
+            "number": 22,
+            "title": "Vouloir, devoir, pouvoir",
+            "summary": "Expressing wish, obligation and possibility.",
+            "sources": [
+              "voulvoir devoir pouvoir verb in present.docx"
+            ]
+          },
+          {
+            "id": "frequency-adverbs",
+            "number": 23,
+            "title": "Les adverbes de fréquence",
+            "summary": "toujours, souvent, parfois, rarement, jamais.",
+            "sources": [
+              "Timeline Adverbs (Les adverbes de fréquence).docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Describing people & things",
+        "lessons": [
+          {
+            "id": "qualitative-adjectives",
+            "number": 24,
+            "title": "Adjectifs qualificatifs: position & feminine",
+            "summary": "BAGS adjectives before the noun, feminine forms.",
+            "sources": [
+              "Adjectives Qualitative – Position and Feminine Forms (A1).docx"
+            ]
+          },
+          {
+            "id": "descriptive-adjectives",
+            "number": 25,
+            "title": "Adjectifs: apparence et caractère",
+            "summary": "Physical appearance and personality adjectives.",
+            "sources": [
+              "French descriptive adjectives (adjectifs qualificatifs.docx"
+            ]
+          },
+          {
+            "id": "physical-description",
+            "number": 26,
+            "title": "La description physique",
+            "summary": "Hair, eyes, height: describing what someone looks like.",
+            "sources": [
+              "la description physique.docx"
+            ]
+          },
+          {
+            "id": "possessive-adjectives",
+            "number": 27,
+            "title": "Les adjectifs possessifs",
+            "summary": "mon, ma, mes, ton, ta, tes…",
+            "sources": [
+              "possessive adjective.docx"
+            ]
+          },
+          {
+            "id": "demonstrative-adjectives",
+            "number": 28,
+            "title": "Les adjectifs démonstratifs",
+            "summary": "ce, cet, cette, ces.",
+            "sources": [
+              "Adjectifs démonstratifs.docx"
+            ]
+          },
+          {
+            "id": "comparative",
+            "number": 29,
+            "title": "Le comparatif",
+            "summary": "plus … que, moins … que, aussi … que.",
+            "sources": [
+              "Le Comparatif (Comparison) –.docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Places, prepositions & quantities",
+        "lessons": [
+          {
+            "id": "contracted-articles",
+            "number": 30,
+            "title": "Les articles contractés",
+            "summary": "au, à la, aux, du, de la, des: practice exercises.",
+            "sources": [
+              "Les articles contractés (A1.docx"
+            ]
+          },
+          {
+            "id": "prepositions-of-place",
+            "number": 31,
+            "title": "Les prépositions de lieu",
+            "summary": "dans, sur, sous, devant, derrière, près de…",
+            "sources": [
+              "Les prépositions de lieu (Prepositions of Place).docx"
+            ]
+          },
+          {
+            "id": "cities-countries",
+            "number": 32,
+            "title": "Villes et pays: à, au, en, aux",
+            "summary": "Which preposition to use with cities and countries.",
+            "sources": [
+              "Les prépositions de lieu  à.docx",
+              "Lesson Les pays avec le.docx"
+            ]
+          },
+          {
+            "id": "aller-venir-countries",
+            "number": 33,
+            "title": "Les pays avec ALLER et VENIR",
+            "summary": "Going to / coming from a country.",
+            "sources": [
+              "Les pays avec ALLER et VENIR.docx"
+            ]
+          },
+          {
+            "id": "verbs-with-prepositions",
+            "number": 34,
+            "title": "Verbes + à, de, en, dans",
+            "summary": "Which prepositions follow common verbs.",
+            "sources": [
+              "Les prépositions À.docx"
+            ]
+          },
+          {
+            "id": "quantities",
+            "number": 35,
+            "title": "Les quantités",
+            "summary": "un kilo de, une bouteille de, un paquet de… for shopping.",
+            "sources": [
+              "Les quantités (Quantities in French).docx"
+            ]
+          },
+          {
+            "id": "avoir-mal",
+            "number": 36,
+            "title": "Avoir mal à + les parties du corps",
+            "summary": "Body parts and talking about pain.",
+            "sources": [
+              "Avoir mal à + les parties du corps.docx"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hard",
+    "title": "Hard",
+    "subtitle": "Avancé A1 → A2: routines, past & future, object pronouns",
+    "modules": [
+      {
+        "title": "Routines & commands",
+        "lessons": [
+          {
+            "id": "pronominal-verbs",
+            "number": 37,
+            "title": "Les verbes pronominaux",
+            "summary": "se laver, se lever, se coucher: daily routine verbs.",
+            "sources": [
+              "Pronominal verbs.docx"
+            ]
+          },
+          {
+            "id": "imperative",
+            "number": 38,
+            "title": "L'impératif présent",
+            "summary": "Giving instructions, orders, advice and invitations.",
+            "sources": [
+              "Lesson L'impératif présent (The Present Imperative).docx",
+              "L'impératif présent (The Present Imperative).docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Past & future",
+        "lessons": [
+          {
+            "id": "recent-past-near-future",
+            "number": 39,
+            "title": "Passé récent & futur proche",
+            "summary": "venir de + infinitif, aller + infinitif.",
+            "sources": [
+              "Le Passé Récent et Le Futur Proche.docx"
+            ]
+          },
+          {
+            "id": "passe-compose",
+            "number": 40,
+            "title": "Le passé composé",
+            "summary": "avoir / être + past participle, agreement, negatives.",
+            "sources": [
+              "Le Passé Composé.docx",
+              "passé composé a1 a2.docx"
+            ]
+          },
+          {
+            "id": "futur-simple",
+            "number": 41,
+            "title": "Le futur simple",
+            "summary": "Future plans, predictions and promises.",
+            "sources": [
+              "le future simple.docx"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Pronouns",
+        "lessons": [
+          {
+            "id": "stressed-pronouns",
+            "number": 42,
+            "title": "Les pronoms toniques",
+            "summary": "moi, toi, lui, elle… after prepositions and for emphasis.",
+            "sources": [
+              "les pronoms toniques.docx"
+            ]
+          },
+          {
+            "id": "cod-coi",
+            "number": 43,
+            "title": "Les pronoms COD et COI",
+            "summary": "le, la, les / lui, leur: replacing objects.",
+            "sources": [
+              "Les pronoms COD et COI.docx"
+            ]
+          },
+          {
+            "id": "y-en",
+            "number": 44,
+            "title": "Les pronoms Y et EN",
+            "summary": "Replacing places, à + thing and de + thing.",
+            "sources": [
+              "( place Y).docx",
+              "le pronom y et en.docx"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

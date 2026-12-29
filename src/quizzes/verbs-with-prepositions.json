@@ -1,0 +1,116 @@
+{
+  "lesson": "verbs-with-prepositions",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Je joue ___ piano.",
+      "options": ["au", "du", "à la", "dans le"],
+      "answer": "du",
+      "explanation": "Jouer de + instrument de musique : de + le piano → du piano. (Jouer à = sports et jeux.)"
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec à, de, en ou dans.",
+      "hint": "Complete with à, de, en or dans.",
+      "text": "Je pense ___ mes parents. Elle essaie ___ parler français. Nous entrons ___ la classe.",
+      "blanks": [
+        { "options": ["à", "de", "en", "dans"], "answer": "à" },
+        { "options": ["à", "de", "en", "dans"], "answer": "de" },
+        { "options": ["à", "de", "en", "dans"], "answer": "dans" }
+      ],
+      "explanation": "penser à ; essayer de + infinitif ; entrer dans (un lieu)."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez les deux parties de la phrase.",
+      "hint": "Match the two halves of the sentence.",
+      "pairs": [
+        { "left": "Je téléphone", "right": "à ma mère." },
+        { "left": "J'ai envie", "right": "de voyager." },
+        { "left": "Je mets le livre", "right": "dans le sac." }
+      ],
+      "explanation": "téléphoner à (une personne) ; avoir envie de ; mettre dans (à l'intérieur)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Salut Léa ! Qu'est-ce que tu fais ce week-end ?" },
+        { "speaker": "B", "text": "Samedi, je joue au tennis avec mon frère." },
+        { "speaker": "B", "text": "Et dimanche, je téléphone à ma grand-mère." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Samedi, Léa…",
+          "options": ["joue au tennis", "joue du piano", "joue au football"],
+          "answer": "joue au tennis",
+          "explanation": "« Samedi, je joue au tennis avec mon frère. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Dimanche, Léa téléphone…",
+          "options": ["à sa grand-mère", "à son frère", "à son professeur"],
+          "answer": "à sa grand-mère",
+          "explanation": "« Dimanche, je téléphone à ma grand-mère. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Karim",
+        "to": "Sophie",
+        "subject": "Vacances !",
+        "body": "Bonjour Sophie,\nJe suis en vacances en Inde ! Je voyage en train et je reste dans un petit hôtel à Jaipur. J'apprends à cuisiner des plats indiens. Je rêve de rester ici !\nÀ bientôt,\nKarim"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Karim voyage…",
+          "options": ["en train", "en bus", "en voiture"],
+          "answer": "en train",
+          "explanation": "« Je voyage en train. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Karim apprend à cuisiner.",
+          "answer": "vrai",
+          "explanation": "« J'apprends à cuisiner des plats indiens. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Karim voyage avec sa famille.",
+          "answer": "nsp",
+          "explanation": "Le courriel ne dit pas avec qui il voyage."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court (40–50 mots)",
+      "hint": "Short message (40–50 words)",
+      "prompt": "Vous écrivez à un ami. Parlez de votre semaine : vos activités, vos projets, vos envies. Utilisez au moins quatre verbes avec à, de, en ou dans.",
+      "model": "Salut Paul ! Cette semaine, je suis en vacances. Le matin, je joue au tennis et l'après-midi, j'apprends à jouer de la guitare. Ce soir, je téléphone à ma sœur. J'ai envie de voyager en train en Italie. Je rêve de visiter Rome ! À bientôt, Ana",
+      "checklist": [
+        "Je salue et je signe mon message.",
+        "J'utilise des verbes avec à (penser à, téléphoner à, apprendre à…).",
+        "J'utilise des verbes avec de (avoir envie de, rêver de, essayer de…).",
+        "J'utilise jouer à (sport) et jouer de (instrument) correctement.",
+        "J'écris 40 à 50 mots."
+      ]
+    }
+  ]
+}

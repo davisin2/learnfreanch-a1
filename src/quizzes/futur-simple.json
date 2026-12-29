@@ -1,0 +1,123 @@
+{
+  "lesson": "futur-simple",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le verbe au futur simple.",
+      "hint": "Complete with the verb in the simple future.",
+      "text": "Demain, je ___ avec le professeur (parler). La semaine prochaine, nous ___ le livre (finir).",
+      "blanks": [
+        { "options": ["parlera", "parlerai", "parlerons"], "answer": "parlerai" },
+        { "options": ["finirons", "finissons", "finirez"], "answer": "finirons" }
+      ],
+      "explanation": "Infinitif + terminaison : je parler-ai, nous finir-ons. (finissons = présent)"
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez l'infinitif et sa forme au futur.",
+      "hint": "Match the infinitive with its future form.",
+      "pairs": [
+        { "left": "être", "right": "je serai" },
+        { "left": "aller", "right": "j'irai" },
+        { "left": "avoir", "right": "j'aurai" }
+      ],
+      "explanation": "Verbes irréguliers : être → ser-, aller → ir-, avoir → aur-."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Demain, il ___ beau.",
+      "options": ["fera", "faira", "fairera", "fait"],
+      "answer": "fera",
+      "explanation": "faire est irrégulier au futur : radical fer- → il fera."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Il", "ne", "viendra", "pas", "demain."],
+      "explanation": "Négation : sujet + ne + verbe au futur + pas."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Qu'est-ce que tu feras l'année prochaine ?" },
+        { "speaker": "B", "text": "J'irai en France. J'étudierai le français à Lyon." },
+        { "speaker": "A", "text": "Et ta sœur ?" },
+        { "speaker": "B", "text": "Elle viendra avec moi en juillet." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "L'année prochaine, la personne étudiera…",
+          "options": ["à Lyon", "à Paris", "à Marseille"],
+          "answer": "à Lyon",
+          "explanation": "« J'étudierai le français à Lyon. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Sa sœur viendra…",
+          "options": ["en juillet", "en juin", "la semaine prochaine"],
+          "answer": "en juillet",
+          "explanation": "« Elle viendra avec moi en juillet. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Paul Dubois",
+        "to": "Madame Martin",
+        "subject": "Absence au cours",
+        "body": "Bonjour Madame Martin,\nLa semaine prochaine, je ne viendrai pas au cours de français. Je serai à Marseille pour mon travail. Je ferai les exercices à la maison et je reviendrai le lundi 14.\nCordialement,\nPaul Dubois"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Paul viendra au cours la semaine prochaine.",
+          "answer": "faux",
+          "explanation": "« Je ne viendrai pas au cours de français. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Pourquoi Paul sera-t-il à Marseille ?",
+          "options": ["Pour son travail", "Pour ses vacances", "Pour voir sa famille"],
+          "answer": "Pour son travail",
+          "explanation": "« Je serai à Marseille pour mon travail. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Paul voyagera en train.",
+          "answer": "nsp",
+          "explanation": "Le courriel ne parle pas du transport."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur vous demande : « Que ferez-vous le week-end prochain ? Et l'année prochaine ? »",
+      "model": "Le week-end prochain, je serai chez mes parents. Samedi, nous mangerons ensemble et dimanche, j'irai au cinéma. L'année prochaine, je voyagerai en France et je parlerai français tous les jours !",
+      "checklist": [
+        "J'utilise des expressions de temps (le week-end prochain, l'année prochaine, demain).",
+        "Je forme le futur avec l'infinitif + -ai, -as, -a, -ons, -ez, -ont.",
+        "J'utilise au moins deux verbes irréguliers (serai, irai, ferai, aurai).",
+        "Je parle de 3 ou 4 projets."
+      ]
+    }
+  ]
+}

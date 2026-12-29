@@ -1,0 +1,112 @@
+{
+  "lesson": "prepositions-of-place",
+  "questions": [
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la préposition et sa traduction.",
+      "hint": "Match the preposition with its translation.",
+      "pairs": [
+        { "left": "derrière", "right": "behind" },
+        { "left": "en face de", "right": "opposite" },
+        { "left": "entre", "right": "between" },
+        { "left": "loin de", "right": "far from" }
+      ],
+      "explanation": "Revoyez le tableau de vocabulaire de la leçon."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec sur, sous ou dans.",
+      "hint": "Complete with sur (on), sous (under) or dans (in).",
+      "text": "Le livre est ___ la table (on). Le chien est ___ la table (under).",
+      "blanks": [
+        { "options": ["sur", "sous", "dans"], "answer": "sur" },
+        { "options": ["sur", "sous", "dans"], "answer": "sous" }
+      ],
+      "explanation": "sur = on ; sous = under ; dans = in."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Le restaurant est près ___ parc.",
+      "options": ["du", "de le", "de la", "au"],
+      "answer": "du",
+      "explanation": "près de + le parc = près du parc."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Pardon madame, où est la banque, s'il vous plaît ?" },
+        { "speaker": "B", "text": "La banque est en face de l'hôtel, à côté de la pharmacie." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La banque est…",
+          "options": ["en face de l'hôtel", "derrière l'hôtel", "loin de l'hôtel"],
+          "answer": "en face de l'hôtel",
+          "explanation": "« La banque est en face de l'hôtel. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "À côté de la banque, il y a…",
+          "options": ["la pharmacie", "la poste", "le cinéma"],
+          "answer": "la pharmacie",
+          "explanation": "« … à côté de la pharmacie. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Inès",
+        "body": "Salut Hugo ! Mon appartement est rue Victor Hugo, entre la poste et le cinéma. En face, il y a un petit parc. Ma voiture rouge est devant la porte. À ce soir ! Inès"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "L'appartement d'Inès est…",
+          "options": ["entre la poste et le cinéma", "derrière la poste", "à côté de la banque"],
+          "answer": "entre la poste et le cinéma",
+          "explanation": "« … entre la poste et le cinéma. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le parc est en face de l'appartement.",
+          "answer": "vrai",
+          "explanation": "« En face, il y a un petit parc. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "L'appartement est grand.",
+          "answer": "nsp",
+          "explanation": "Le message ne parle pas de la taille de l'appartement."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "L'examinateur demande : « Où est ton sac ? Où est ton livre ? Où est ton école ? » Répondez avec des prépositions de lieu.",
+      "model": "Mon sac est sur la chaise. Mon livre est dans mon sac. Mon école est près de ma maison, à côté du parc et en face de la banque.",
+      "checklist": [
+        "J'utilise dans, sur, sous, devant, derrière ou entre.",
+        "J'utilise près de, loin de, à côté de ou en face de.",
+        "J'utilise du / des après « de » (à côté du parc, près des écoles).",
+        "Je fais trois phrases ou plus."
+      ]
+    }
+  ]
+}

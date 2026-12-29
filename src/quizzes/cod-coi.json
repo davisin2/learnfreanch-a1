@@ -1,0 +1,123 @@
+{
+  "lesson": "cod-coi",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Remplacez le complément par un pronom. Choisissez la bonne réponse.",
+      "hint": "Replace the object with a pronoun. Choose the correct answer.",
+      "prompt": "Je regarde le film. → Je ___ regarde.",
+      "options": ["le", "la", "les", "lui"],
+      "answer": "le",
+      "explanation": "regarder quoi ? → le film (COD, masculin singulier) → le."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Je parle à Paul. → Je ___ parle.",
+      "options": ["lui", "le", "leur", "la"],
+      "answer": "lui",
+      "explanation": "parler à qui ? → à Paul (COI, singulier) → lui."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le bon pronom COD ou COI.",
+      "hint": "Complete with the correct direct or indirect object pronoun.",
+      "text": "J'écris à mes parents. → Je ___ écris. Nous achetons les livres. → Nous ___ achetons. Elle aime Marie. → Elle ___ aime.",
+      "blanks": [
+        { "options": ["les", "leur", "lui"], "answer": "leur" },
+        { "options": ["les", "leur", "le"], "answer": "les" },
+        { "options": ["la", "l'", "lui"], "answer": "l'" }
+      ],
+      "explanation": "écrire à + personnes (pluriel) → leur ; acheter les livres (COD pluriel) → les ; aimer Marie (COD) → la → l' devant une voyelle."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Je", "ne", "le", "regarde", "pas."],
+      "explanation": "Sujet + ne + pronom + verbe + pas."
+    },
+    {
+      "type": "truefalse",
+      "section": "langue",
+      "instruction": "Vrai ou faux ?",
+      "hint": "True or false?",
+      "statement": "Dans « Il téléphone à son père », « à son père » est un COD.",
+      "answer": "faux",
+      "explanation": "Il téléphone à qui ? → à son père : il y a « à », donc c'est un COI (pronom : lui)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu téléphones à ta mère ce soir ?" },
+        { "speaker": "B", "text": "Oui, je lui téléphone à huit heures." },
+        { "speaker": "A", "text": "Et tes amis, tu les invites quand ?" },
+        { "speaker": "B", "text": "Je les invite samedi." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "À huit heures, la personne téléphone…",
+          "options": ["à sa mère", "à ses amis", "à son père"],
+          "answer": "à sa mère",
+          "explanation": "« je lui téléphone » : lui = à ta mère."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Samedi, la personne invite…",
+          "options": ["ses amis", "sa mère", "ses parents"],
+          "answer": "ses amis",
+          "explanation": "« Je les invite samedi » : les = tes amis."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le SMS et répondez aux questions.",
+      "hint": "Read the text message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Nina",
+        "body": "Salut Hugo ! Tu as mon livre de français ? Je le cherche partout ! Demain, je ne viens pas au cours, je suis malade. Tu peux parler à Madame Leroy ? Merci ! Nina"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Dans « Je le cherche », le = …",
+          "options": ["le livre de français", "le cours", "Hugo"],
+          "answer": "le livre de français",
+          "explanation": "Nina cherche son livre de français → elle le cherche."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Nina va au cours demain.",
+          "answer": "faux",
+          "explanation": "« Demain, je ne viens pas au cours, je suis malade. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Posez des questions à l'examinateur sur ses habitudes et répondez à ses questions avec un pronom (le, la, les, lui, leur). Exemple : Tu regardes la télévision ? Tu téléphones à tes parents ?",
+      "model": "— Tu regardes la télévision le soir ? — Oui, je la regarde tous les soirs. — Tu téléphones à tes parents ? — Oui, je leur téléphone le dimanche. — Et ton frère ? — Je lui écris souvent. — Tu aimes le café ? — Non, je ne l'aime pas.",
+      "checklist": [
+        "Je remplace un COD par le, la, l' ou les.",
+        "Je remplace « à + personne » par lui ou leur.",
+        "Je place le pronom avant le verbe.",
+        "À la forme négative : ne + pronom + verbe + pas."
+      ]
+    }
+  ]
+}

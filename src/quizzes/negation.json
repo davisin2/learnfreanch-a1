@@ -1,0 +1,117 @@
+{
+  "lesson": "negation",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "J'ai un chien. → Je n'ai pas ___ chien.",
+      "options": ["un", "de", "le", "du"],
+      "answer": "de",
+      "explanation": "Avec avoir à la forme négative : un / une / des → de (d')."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the correct order.",
+      "words": ["Je", "ne", "parle", "pas", "anglais."],
+      "explanation": "Sujet + ne + verbe + pas + complément."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez les phrases négatives.",
+      "hint": "Complete the negative sentences.",
+      "text": "Elle ___ est pas française et nous n'avons pas ___ voiture.",
+      "blanks": [
+        { "options": ["ne", "n'", "pas"], "answer": "n'" },
+        { "options": ["une", "de", "la"], "answer": "de" }
+      ],
+      "explanation": "est commence par une voyelle → n' ; avoir + négation → pas de voiture."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Tu aimes le café ? Non, ___",
+      "options": ["je n'aime pas le café.", "je n'aime pas de café.", "je ne aime pas le café.", "je aime pas le café."],
+      "answer": "je n'aime pas le café.",
+      "explanation": "aime commence par une voyelle → n' ; avec aimer, l'article « le » ne change pas."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu es étudiant ?" },
+        { "speaker": "B", "text": "Non, je ne suis pas étudiant. Je suis professeur." },
+        { "speaker": "A", "text": "Tu as des enfants ?" },
+        { "speaker": "B", "text": "Non, je n'ai pas d'enfants." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "L'homme est…",
+          "options": ["professeur", "étudiant", "médecin"],
+          "answer": "professeur",
+          "explanation": "« Je ne suis pas étudiant. Je suis professeur. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "L'homme a deux enfants.",
+          "answer": "faux",
+          "explanation": "« Je n'ai pas d'enfants. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Sophie",
+        "body": "Salut Marc ! Ce soir, je ne mange pas à la maison. Je travaille au restaurant jusqu'à 23 h. Je n'ai pas de voiture. Tu es libre à 23 h ? Merci ! Sophie"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Sophie mange à la maison ce soir.",
+          "answer": "faux",
+          "explanation": "« je ne mange pas à la maison »."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Sophie n'a pas de…",
+          "options": ["voiture", "travail", "téléphone"],
+          "answer": "voiture",
+          "explanation": "« Je n'ai pas de voiture. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Marc est libre à 23 h.",
+          "answer": "nsp",
+          "explanation": "Sophie pose la question, mais on ne connaît pas la réponse de Marc."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "Répondez « non » aux questions de l'examinateur avec une phrase complète : Tu es français ? Tu as une voiture ? Tu aimes le thé ? Tu habites à Paris ?",
+      "model": "Non, je ne suis pas français. Non, je n'ai pas de voiture. Non, je n'aime pas le thé. Non, je n'habite pas à Paris.",
+      "checklist": [
+        "J'utilise ne … pas autour du verbe.",
+        "J'utilise n' devant une voyelle (je n'aime pas, je n'habite pas).",
+        "Avec avoir, j'utilise « pas de » (je n'ai pas de voiture)."
+      ]
+    }
+  ]
+}

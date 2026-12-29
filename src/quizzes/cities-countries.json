@@ -1,0 +1,121 @@
+{
+  "lesson": "cities-countries",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec au, en ou aux.",
+      "hint": "Complete with au, en or aux.",
+      "text": "Cet été, je vais ___ Canada, ___ France et ___ États-Unis.",
+      "blanks": [
+        { "options": ["au", "en", "aux"], "answer": "au" },
+        { "options": ["au", "en", "aux"], "answer": "en" },
+        { "options": ["au", "en", "aux"], "answer": "aux" }
+      ],
+      "explanation": "le Canada → au ; la France → en ; les États-Unis → aux."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "J'habite ___ Paris.",
+      "options": ["à", "au", "en", "à la"],
+      "answer": "à",
+      "explanation": "Avec une ville, on utilise « à » : à Paris."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Ils vont ___ Iran.",
+      "options": ["en", "au", "à l'", "aux"],
+      "answer": "en",
+      "explanation": "Pays qui commence par une voyelle → en, même s'il est masculin : en Iran."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu vas où en vacances ?" },
+        { "speaker": "B", "text": "Je vais au Japon avec ma sœur. Et toi ?" },
+        { "speaker": "A", "text": "Moi, je vais en Espagne." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La personne B va…",
+          "options": ["au Japon", "en Chine", "au Portugal"],
+          "answer": "au Japon",
+          "explanation": "« Je vais au Japon avec ma sœur. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "La personne A va…",
+          "options": ["en Espagne", "en Italie", "aux États-Unis"],
+          "answer": "en Espagne",
+          "explanation": "« Moi, je vais en Espagne. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la carte postale et répondez aux questions.",
+      "hint": "Read the postcard and answer the questions.",
+      "document": {
+        "kind": "text",
+        "title": "Carte postale",
+        "body": "Chère Maria,\nJe suis en vacances au Portugal, à Lisbonne. La ville est très belle ! Demain, je vais à la plage. La semaine prochaine, je vais au Maroc.\nBisous,\nPierre"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Où est Pierre maintenant ?",
+          "options": ["Au Portugal", "Au Maroc", "En Espagne"],
+          "answer": "Au Portugal",
+          "explanation": "« Je suis en vacances au Portugal, à Lisbonne. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Demain, Pierre va à la plage.",
+          "answer": "vrai",
+          "explanation": "« Demain, je vais à la plage. »"
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez le texte et complétez la fiche de voyage.",
+      "hint": "Read the text and fill in the travel form.",
+      "document": {
+        "kind": "text",
+        "body": "Je m'appelle Ahmed Benali. J'habite à Marseille, en France. En juillet, je vais au Canada, à Montréal."
+      },
+      "fields": [
+        { "label": "Ville d'habitation", "accept": ["Marseille", "à Marseille"] },
+        { "label": "Pays de destination", "accept": ["Canada", "le Canada", "au Canada"] },
+        { "label": "Ville de destination", "accept": ["Montréal", "à Montréal"] }
+      ],
+      "explanation": "« J'habite à Marseille… je vais au Canada, à Montréal. »"
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Demandez à l'examinateur où il va en vacances, puis répondez à la même question. Parlez d'un pays et d'une ville.",
+      "model": "Tu vas où en vacances ? … Moi, je vais en Italie, à Rome. Après, je vais aux États-Unis, à New York. Et l'année prochaine, je vais au Brésil !",
+      "checklist": [
+        "J'utilise « à » avec une ville (à Rome).",
+        "J'utilise « au » avec un pays masculin (au Brésil).",
+        "J'utilise « en » avec un pays féminin ou qui commence par une voyelle (en Italie).",
+        "J'utilise « aux » avec un pays pluriel (aux États-Unis)."
+      ]
+    }
+  ]
+}

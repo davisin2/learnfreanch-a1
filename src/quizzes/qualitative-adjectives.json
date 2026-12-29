@@ -1,0 +1,115 @@
+{
+  "lesson": "qualitative-adjectives",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "a beautiful house →",
+      "options": ["une belle maison", "une maison belle", "une beau maison", "une maison beau"],
+      "answer": "une belle maison",
+      "explanation": "« beau » est un adjectif BAGS (beauté) : il va avant le nom. Maison est féminin → belle."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la phrase correcte.",
+      "hint": "Choose the correct sentence.",
+      "prompt": "a black cat →",
+      "options": ["C'est un chat noir.", "C'est un noir chat.", "C'est une chat noire.", "C'est un chat noire."],
+      "answer": "C'est un chat noir.",
+      "explanation": "Les couleurs vont après le nom. Chat est masculin → noir."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec la forme féminine.",
+      "hint": "Complete with the feminine form.",
+      "text": "Marie est ___ (heureux), ___ (sportif) et très ___ (gentil).",
+      "blanks": [
+        { "options": ["heureux", "heureuse", "heureuxe"], "answer": "heureuse" },
+        { "options": ["sportif", "sportife", "sportive"], "answer": "sportive" },
+        { "options": ["gentil", "gentile", "gentille"], "answer": "gentille" }
+      ],
+      "explanation": "-eux → -euse ; -f → -ve ; gentil → gentille (on double la consonne)."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["J'ai", "une", "petite", "voiture", "rouge."],
+      "explanation": "petite (taille, BAGS) avant le nom ; rouge (couleur) après le nom."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez aux questions.",
+      "hint": "Listen and answer the questions.",
+      "audio": "Bonjour ! Je m'appelle Lucie. J'habite dans une petite maison avec un grand jardin. J'ai un chat blanc. Il est très gentil.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La maison de Lucie est…",
+          "options": ["petite", "grande", "vieille"],
+          "answer": "petite",
+          "explanation": "« J'habite dans une petite maison avec un grand jardin. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Le chat de Lucie est…",
+          "options": ["blanc", "noir", "gris"],
+          "answer": "blanc",
+          "explanation": "« J'ai un chat blanc. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez l'annonce et répondez aux questions.",
+      "hint": "Read the ad and answer the questions.",
+      "document": {
+        "kind": "ad",
+        "title": "À vendre",
+        "body": "Une belle table ronde : 40 euros.\nUne petite voiture rouge, très bonne voiture : 3 000 euros.\nUn vieux vélo noir : 30 euros.\nTéléphone : 06 12 34 56 78"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La table est…",
+          "options": ["ronde", "carrée", "longue"],
+          "answer": "ronde",
+          "explanation": "« Une belle table ronde »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le vélo est nouveau.",
+          "answer": "faux",
+          "explanation": "C'est « un vieux vélo noir »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "La voiture est rapide.",
+          "answer": "nsp",
+          "explanation": "L'annonce dit « petite », « rouge » et « bonne », mais pas « rapide »."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message (40–50 words)",
+      "prompt": "Écrivez un message à un ami français (40 à 50 mots). Décrivez votre meilleur ami ou votre meilleure amie avec cinq adjectifs.",
+      "model": "Salut Paul ! Ma meilleure amie s'appelle Priya. C'est une fille intelligente et très gentille. Elle est sportive et sérieuse. Elle a un petit chien noir et une belle voiture rouge. Elle est indienne et elle est toujours heureuse ! À bientôt, Anna",
+      "checklist": [
+        "J'utilise cinq adjectifs.",
+        "Les adjectifs BAGS (beau, petit, bon…) sont avant le nom.",
+        "Les couleurs et le caractère sont après le nom.",
+        "J'accorde l'adjectif au féminin si nécessaire (gentille, sportive…)."
+      ]
+    }
+  ]
+}

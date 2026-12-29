@@ -1,0 +1,120 @@
+{
+  "lesson": "descriptive-adjectives",
+  "questions": [
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez l'adjectif et sa traduction.",
+      "hint": "Match the adjective with its translation.",
+      "pairs": [
+        { "left": "timide", "right": "shy" },
+        { "left": "paresseux", "right": "lazy" },
+        { "left": "drôle", "right": "funny" },
+        { "left": "généreux", "right": "generous" }
+      ],
+      "explanation": "Revoyez le tableau « Le caractère » de la leçon."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Mon frère est travailleur. Ma sœur est ___.",
+      "options": ["travailleuse", "travailleure", "travailleur", "travaillère"],
+      "answer": "travailleuse",
+      "explanation": "travailleur → travailleuse (comme menteur → menteuse)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez le bon adjectif.",
+      "hint": "Choose the right adjective.",
+      "prompt": "Une personne qui pose beaucoup de questions est…",
+      "options": ["curieuse", "timide", "paresseuse", "calme"],
+      "answer": "curieuse",
+      "explanation": "curieux / curieuse = curious."
+    },
+    {
+      "type": "truefalse",
+      "section": "langue",
+      "instruction": "Vrai ou faux ?",
+      "hint": "True or false?",
+      "statement": "« Méchant » est le contraire de « gentil ».",
+      "answer": "vrai",
+      "explanation": "gentil = kind ; méchant = mean."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Comment est ton nouveau professeur ?" },
+        { "speaker": "B", "text": "Il est très sympathique et drôle. Mais il est un peu impatient." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le professeur est…",
+          "options": ["drôle", "timide", "méchant"],
+          "answer": "drôle",
+          "explanation": "« Il est très sympathique et drôle. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le professeur est patient.",
+          "answer": "faux",
+          "explanation": "« Il est un peu impatient. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Sophie",
+        "to": "Inès",
+        "subject": "Ma nouvelle amie",
+        "body": "Salut Inès,\nMa nouvelle amie s'appelle Julia. Elle est italienne. Elle est très sociable et généreuse. Elle est aussi travailleuse : elle étudie tous les jours. Mais elle est un peu nerveuse avant les examens.\nBisous,\nSophie"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Julia est…",
+          "options": ["sociable et généreuse", "timide et paresseuse", "méchante et égoïste"],
+          "answer": "sociable et généreuse",
+          "explanation": "« Elle est très sociable et généreuse. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Julia est paresseuse.",
+          "answer": "faux",
+          "explanation": "Elle est travailleuse : elle étudie tous les jours."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Julia a vingt ans.",
+          "answer": "nsp",
+          "explanation": "Le courriel ne donne pas l'âge de Julia."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur demande : « Comment êtes-vous ? Et comment est votre meilleur ami ? » Décrivez votre caractère et le caractère d'un ami.",
+      "model": "Je suis calme, curieuse et un peu timide. Je suis aussi travailleuse. Mon meilleur ami s'appelle Rahul. Il est drôle, généreux et très sociable, mais il est un peu impatient.",
+      "checklist": [
+        "J'utilise être + adjectif (je suis, il est, elle est).",
+        "J'utilise trois adjectifs de caractère ou plus.",
+        "J'accorde l'adjectif (généreux / généreuse, travailleur / travailleuse).",
+        "J'utilise « très » ou « un peu »."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "lesson": "questions",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "___ habites-tu ? J'habite à Bangalore.",
+      "options": ["Où", "Quand", "Qui", "Combien"],
+      "answer": "Où",
+      "explanation": "La réponse est un lieu → Où (where)."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le bon mot interrogatif.",
+      "hint": "Complete with the correct question word.",
+      "text": "___ t'appelles-tu ? ___ est ton professeur ?",
+      "blanks": [
+        { "options": ["Comment", "Où", "Combien"], "answer": "Comment" },
+        { "options": ["Qui", "Quand", "Pourquoi"], "answer": "Qui" }
+      ],
+      "explanation": "Comment t'appelles-tu ? (name) ; Qui est ton professeur ? (a person)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la question correcte (inversion).",
+      "hint": "Choose the correct question (inversion).",
+      "prompt": "Il aime le football. → ?",
+      "options": ["Aime-t-il le football ?", "Aime-il le football ?", "Il aime-t-il le football ?", "Aime il le football ?"],
+      "answer": "Aime-t-il le football ?",
+      "explanation": "Verbe + -t- + il : on ajoute -t- entre deux voyelles."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the correct order.",
+      "words": ["Est-ce", "que", "tu", "parles", "français ?"],
+      "explanation": "Est-ce que + sujet + verbe + complément ?"
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la question et la réponse.",
+      "hint": "Match the question with the answer.",
+      "pairs": [
+        { "left": "Quel âge as-tu ?", "right": "J'ai douze ans." },
+        { "left": "Combien de frères as-tu ?", "right": "J'ai deux frères." },
+        { "left": "Quand commence le cours ?", "right": "À neuf heures." }
+      ],
+      "explanation": "Quel âge → l'âge ; Combien → un nombre ; Quand → un moment."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour ! Comment t'appelles-tu ?" },
+        { "speaker": "B", "text": "Je m'appelle Riya." },
+        { "speaker": "A", "text": "Pourquoi apprends-tu le français ?" },
+        { "speaker": "B", "text": "Parce que j'aime la France et la musique française." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Comment s'appelle l'élève ?",
+          "options": ["Riya", "Rita", "Maya"],
+          "answer": "Riya",
+          "explanation": "« Je m'appelle Riya. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Pourquoi Riya apprend-elle le français ?",
+          "options": ["Elle aime la France.", "Elle travaille en France.", "Elle a un ami français."],
+          "answer": "Elle aime la France.",
+          "explanation": "« Parce que j'aime la France et la musique française. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez l'annonce et répondez aux questions.",
+      "hint": "Read the ad and answer the questions.",
+      "document": {
+        "kind": "ad",
+        "title": "Cours de français pour adultes",
+        "body": "Quand ? Le lundi et le jeudi, de 18 h à 20 h.\nOù ? 12, rue Victor Hugo, Bangalore.\nCombien ? 90 euros par mois.\nContact : info@ecole-alliance.in"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quand sont les cours ?",
+          "options": ["Le lundi et le jeudi", "Le mardi et le vendredi", "Le samedi et le dimanche"],
+          "answer": "Le lundi et le jeudi",
+          "explanation": "« Quand ? Le lundi et le jeudi »."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Combien coûtent les cours ?",
+          "options": ["90 euros par mois", "18 euros par mois", "12 euros par mois"],
+          "answer": "90 euros par mois",
+          "explanation": "« Combien ? 90 euros par mois. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Exchanging information",
+      "prompt": "Vous rencontrez un nouvel étudiant. Posez-lui 5 questions avec des mots interrogatifs différents (comment, où, quel, pourquoi, combien…).",
+      "model": "Comment t'appelles-tu ? Où habites-tu ? Quel âge as-tu ? Pourquoi apprends-tu le français ? Combien de langues parles-tu ? Est-ce que tu aimes la musique ?",
+      "checklist": [
+        "J'utilise au moins 4 mots interrogatifs différents.",
+        "J'utilise « est-ce que » ou l'inversion (habites-tu ?).",
+        "Je mets un trait d'union dans l'inversion (as-tu ?)."
+      ]
+    }
+  ]
+}

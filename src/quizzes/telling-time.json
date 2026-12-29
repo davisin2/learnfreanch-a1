@@ -1,0 +1,127 @@
+{
+  "lesson": "telling-time",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Il est 3 h 45. Il est…",
+      "options": [
+        "quatre heures moins le quart",
+        "trois heures moins le quart",
+        "trois heures et quart",
+        "quatre heures et quart"
+      ],
+      "answer": "quatre heures moins le quart",
+      "explanation": "3 h 45 = 4 heures moins 15 minutes → quatre heures moins le quart."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la phrase et l'heure.",
+      "hint": "Match the sentence with the time.",
+      "pairs": [
+        { "left": "Il est minuit.", "right": "00:00" },
+        { "left": "Il est six heures et demie.", "right": "6:30" },
+        { "left": "Il est cinq heures et quart.", "right": "5:15" }
+      ],
+      "explanation": "minuit = 00:00 ; et demie = 30 ; et quart = 15."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec matin, après-midi ou soir.",
+      "hint": "Complete with morning, afternoon or evening.",
+      "text": "7:00 → Il est sept heures du ___. 20:00 → Il est huit heures du ___.",
+      "blanks": [
+        { "options": ["matin", "soir", "après-midi"], "answer": "matin" },
+        { "options": ["matin", "soir", "après-midi"], "answer": "soir" }
+      ],
+      "explanation": "du matin = in the morning ; du soir = in the evening (de l'après-midi = in the afternoon)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Pardon Madame, quelle heure est-il ?" },
+        { "speaker": "B", "text": "Il est dix heures vingt." },
+        { "speaker": "A", "text": "Merci ! Mon train est à onze heures moins le quart." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quelle heure est-il ?",
+          "options": ["10 h 20", "10 h 12", "12 h 20"],
+          "answer": "10 h 20",
+          "explanation": "« Il est dix heures vingt. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Le train est à…",
+          "options": ["10 h 45", "11 h 15", "11 h 45"],
+          "answer": "10 h 45",
+          "explanation": "onze heures moins le quart = 10 h 45."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez l'affiche et répondez aux questions.",
+      "hint": "Read the sign and answer the questions.",
+      "document": {
+        "kind": "sign",
+        "title": "Boulangerie Dupain",
+        "body": "Ouverte du mardi au dimanche\nMatin : 7 h – 13 h\nAprès-midi : 15 h 30 – 19 h 45\nFermée le lundi"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "L'après-midi, la boulangerie ouvre à…",
+          "options": ["trois heures et demie", "trois heures et quart", "quatre heures moins le quart"],
+          "answer": "trois heures et demie",
+          "explanation": "15 h 30 = trois heures et demie de l'après-midi."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Le soir, la boulangerie ferme à…",
+          "options": ["huit heures moins le quart", "sept heures et quart", "sept heures moins le quart"],
+          "answer": "huit heures moins le quart",
+          "explanation": "19 h 45 = huit heures moins le quart du soir."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez le message et complétez la fiche.",
+      "hint": "Read the message and fill in the form.",
+      "document": {
+        "kind": "text",
+        "body": "Le cours de français est le mardi. Il commence à six heures et demie du soir et il finit à huit heures du soir."
+      },
+      "fields": [
+        { "label": "Début du cours (ex. 9 h 15)", "accept": ["18 h 30", "18h30", "18:30", "6 h 30", "6h30", "6:30"] },
+        { "label": "Fin du cours (ex. 9 h 15)", "accept": ["20 h", "20h", "20 h 00", "20h00", "20:00", "8 h", "8h", "8 h 00", "8h00", "8:00"] }
+      ],
+      "explanation": "six heures et demie du soir = 18 h 30 ; huit heures du soir = 20 h."
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Demandez l'heure à un(e) camarade, puis demandez à quelle heure il/elle a son cours de français. Répondez aussi à ses questions.",
+      "model": "Quelle heure est-il ? — Il est neuf heures dix. Et ton cours de français, c'est à quelle heure ? — C'est à sept heures moins le quart du soir.",
+      "checklist": [
+        "Je demande : Quelle heure est-il ?",
+        "Je réponds avec « Il est… heure(s) ».",
+        "J'utilise et quart, et demie, moins le quart.",
+        "Je précise du matin, de l'après-midi ou du soir."
+      ]
+    }
+  ]
+}

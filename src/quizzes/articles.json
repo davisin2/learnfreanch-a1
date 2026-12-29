@@ -1,0 +1,115 @@
+{
+  "lesson": "articles",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Voici ___ école.",
+      "options": ["l'", "le", "la", "les"],
+      "answer": "l'",
+      "explanation": "« école » commence par une voyelle → l'école."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "C'est ___ voiture.",
+      "options": ["une", "un", "des", "du"],
+      "answer": "une",
+      "explanation": "« voiture » est féminin singulier → une voiture."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec du, de la, de l' ou des.",
+      "hint": "Complete with du, de la, de l' or des.",
+      "text": "Je mange ___ pain et ___ salade. Je bois ___ eau.",
+      "blanks": [
+        { "options": ["du", "de la", "de l'", "des"], "answer": "du" },
+        { "options": ["du", "de la", "de l'", "des"], "answer": "de la" },
+        { "options": ["du", "de la", "de l'", "des"], "answer": "de l'" }
+      ],
+      "explanation": "le pain (m) → du ; la salade (f) → de la ; l'eau (voyelle) → de l'."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le français et l'anglais.",
+      "hint": "Match the French with the English.",
+      "pairs": [
+        { "left": "un garçon", "right": "a boy" },
+        { "left": "les étudiants", "right": "the students" },
+        { "left": "des livres", "right": "some books" }
+      ],
+      "explanation": "un = a (m) ; les = the (pluriel) ; des = some (pluriel)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Qu'est-ce que tu manges ?" },
+        { "speaker": "B", "text": "Je mange du pain et des fruits. Et je bois de l'eau." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La personne B mange…",
+          "options": ["du pain et des fruits", "de la salade et du pain", "des pommes et de la salade"],
+          "answer": "du pain et des fruits",
+          "explanation": "« Je mange du pain et des fruits. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "La personne B boit…",
+          "options": ["de l'eau", "du lait", "du café"],
+          "answer": "de l'eau",
+          "explanation": "« Je bois de l'eau. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la note et répondez aux questions.",
+      "hint": "Read the note and answer the questions.",
+      "document": {
+        "kind": "note",
+        "body": "Léo,\nJ'achète des pommes et du pain pour ce soir.\nTon livre est sur la table.\nMaman"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Qu'est-ce que Maman achète ?",
+          "options": ["Des pommes et du pain", "De la salade et du pain", "Des fruits et de l'eau"],
+          "answer": "Des pommes et du pain",
+          "explanation": "« J'achète des pommes et du pain. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Le livre de Léo est sur la chaise.",
+          "answer": "faux",
+          "explanation": "« Ton livre est sur la table. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message",
+      "prompt": "Vous partagez un appartement. Écrivez une note à votre colocataire : dites ce que vous achetez au marché et où sont les choses dans la maison (40 à 50 mots).",
+      "model": "Salut Paul ! Je vais au marché. J'achète du pain, de la salade, des fruits et de l'eau. Le livre de français est sur la table et les clés sont dans la cuisine. C'est une bonne idée, une salade ce soir ? À plus tard ! Léa",
+      "checklist": [
+        "J'utilise le, la, l', les pour une chose précise (la table).",
+        "J'utilise un, une, des pour une chose en général.",
+        "J'utilise du, de la, de l' pour la nourriture et les boissons.",
+        "J'écris entre 40 et 50 mots."
+      ]
+    }
+  ]
+}

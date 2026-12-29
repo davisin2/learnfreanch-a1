@@ -1,0 +1,111 @@
+{
+  "lesson": "y-en",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec y ou en.",
+      "hint": "Complete with y or en.",
+      "text": "Je pense à mon examen. → J'___ pense. Il a besoin de ce livre. → Il ___ a besoin. Nous sommes au restaurant. → Nous ___ sommes.",
+      "blanks": [
+        { "options": ["y", "en", "le"], "answer": "y" },
+        { "options": ["y", "en", "le"], "answer": "en" },
+        { "options": ["y", "en", "lui"], "answer": "y" }
+      ],
+      "explanation": "penser à + chose → y ; avoir besoin de → en ; au restaurant (un lieu) → y."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "— Tu as des frères ? — Oui, j'___ ai deux.",
+      "options": ["en", "y", "les", "leur"],
+      "answer": "en",
+      "explanation": "des + nom (quantité) → en, et on garde le nombre : j'en ai deux."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la phrase et la phrase avec le pronom.",
+      "hint": "Match each sentence with its pronoun version.",
+      "pairs": [
+        { "left": "Je parle de mon travail.", "right": "J'en parle." },
+        { "left": "Elle habite à Lyon.", "right": "Elle y habite." },
+        { "left": "Je pense à Marie.", "right": "Je pense à elle." },
+        { "left": "J'ai trois livres.", "right": "J'en ai trois." }
+      ],
+      "explanation": "de + chose → en ; à + lieu → y ; à + personne → pronom tonique (à elle) ; quantité → en + nombre."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Tu vas au marché ?" },
+        { "speaker": "B", "text": "Oui, j'y vais maintenant." },
+        { "speaker": "A", "text": "Tu achètes des pommes ?" },
+        { "speaker": "B", "text": "Oui, j'en achète un kilo." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Où va la personne ?",
+          "options": ["Au marché", "Au restaurant", "À la banque"],
+          "answer": "Au marché",
+          "explanation": "« Tu vas au marché ? — Oui, j'y vais » : y = au marché."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Quelle quantité de pommes la personne achète-t-elle ?",
+          "options": ["Un kilo", "Deux kilos", "Un demi-kilo"],
+          "answer": "Un kilo",
+          "explanation": "« J'en achète un kilo » : en = des pommes."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Max",
+        "to": "Clara",
+        "subject": "Viens à Lyon !",
+        "body": "Salut Clara !\nTu connais Lyon ? Moi, j'y habite depuis deux ans et j'adore la ville. Il y a beaucoup de bons restaurants : j'en connais dix ! Viens en mai !\nÀ bientôt,\nMax"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Max habite à Lyon.",
+          "answer": "vrai",
+          "explanation": "« j'y habite depuis deux ans » : y = à Lyon."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Max connaît combien de restaurants ?",
+          "options": ["Dix", "Deux", "Beaucoup, mais il ne dit pas combien"],
+          "answer": "Dix",
+          "explanation": "« j'en connais dix » : en = des restaurants."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Répondez aux questions de l'examinateur avec y ou en : Vous allez souvent au cinéma ? Vous habitez en ville ? Vous avez des frères et sœurs ? Vous mangez des fruits ?",
+      "model": "Oui, j'y vais souvent, le samedi. Non, je n'y habite pas, j'habite à la campagne. Oui, j'en ai deux : un frère et une sœur. Oui, j'en mange beaucoup !",
+      "checklist": [
+        "J'utilise y pour un lieu ou « à + chose ».",
+        "J'utilise en pour « de + chose » ou une quantité.",
+        "Je garde le nombre avec en (j'en ai deux).",
+        "Je place y / en avant le verbe (je n'y vais pas)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "lesson": "stressed-pronouns",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le bon pronom.",
+      "hint": "Complete with the correct pronoun.",
+      "text": "Je vais au cinéma. Tu viens avec ___ ? Ce cadeau est pour Paul : c'est pour ___. Mes sœurs habitent à Paris ; je dors chez ___.",
+      "blanks": [
+        { "options": ["je", "moi", "me"], "answer": "moi" },
+        { "options": ["il", "lui", "eux"], "answer": "lui" },
+        { "options": ["ils", "eux", "elles"], "answer": "elles" }
+      ],
+      "explanation": "Après une préposition (avec, pour, chez) → pronom tonique : moi, lui, elles (mes sœurs = féminin pluriel)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Pierre et Marc jouent au football. Je joue avec ___.",
+      "options": ["eux", "ils", "elles", "lui"],
+      "answer": "eux",
+      "explanation": "Pierre et Marc = masculin pluriel → eux (ils est un pronom sujet)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "— Qui est là ? — C'est ___ !",
+      "options": ["moi", "je", "me"],
+      "answer": "moi",
+      "explanation": "Après « C'est » → pronom tonique : C'est moi."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le pronom sujet et le pronom tonique.",
+      "hint": "Match the subject pronoun with the stressed pronoun.",
+      "pairs": [
+        { "left": "tu", "right": "toi" },
+        { "left": "il", "right": "lui" },
+        { "left": "ils", "right": "eux" }
+      ],
+      "explanation": "je → moi, tu → toi, il → lui, elle → elle, nous → nous, vous → vous, ils → eux, elles → elles."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Allô, c'est toi, Sophie ?" },
+        { "speaker": "B", "text": "Oui, c'est moi ! Ce soir, je vais au restaurant avec Marc. Tu viens avec nous ?" },
+        { "speaker": "A", "text": "Oui, avec plaisir !" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Ce soir, Sophie va au restaurant avec…",
+          "options": ["Marc", "ses parents", "sa sœur"],
+          "answer": "Marc",
+          "explanation": "« Je vais au restaurant avec Marc. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "La personne A ne va pas au restaurant.",
+          "answer": "faux",
+          "explanation": "« Tu viens avec nous ? » — « Oui, avec plaisir ! »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la note et répondez aux questions.",
+      "hint": "Read the note and answer the questions.",
+      "document": {
+        "kind": "note",
+        "body": "Julie,\nCe soir, je suis chez Thomas. Le dîner est dans le frigo, c'est pour toi. Le gâteau n'est pas pour toi : il est pour Pierre, c'est son anniversaire !\nBisous,\nMaman"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le gâteau est pour…",
+          "options": ["Pierre", "Julie", "Thomas"],
+          "answer": "Pierre",
+          "explanation": "« Il est pour Pierre » = il est pour lui."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Ce soir, Maman est chez elle.",
+          "answer": "faux",
+          "explanation": "Elle est chez Thomas (chez lui)."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Dialogue simulé",
+      "hint": "Role-play",
+      "prompt": "Vous organisez une sortie avec un(e) ami(e). Proposez une activité et dites avec qui vous allez.",
+      "model": "Salut Paul ! Samedi, je vais au cinéma avec Léa et Marc. Tu viens avec nous ? Moi, j'aime les films français. Je passe chez toi à sept heures ? Après le film, on mange chez Marc : c'est son anniversaire, j'ai un cadeau pour lui !",
+      "checklist": [
+        "J'utilise un pronom tonique après avec, pour, chez (avec nous, chez toi).",
+        "J'utilise un pronom tonique pour insister (Moi, j'aime…).",
+        "Je ne dis pas « avec tu » ou « chez je ».",
+        "Je pose une question à mon ami(e)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "lesson": "accents",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Dans « père », l'accent sur le « è » s'appelle…",
+      "options": ["l'accent grave", "l'accent aigu", "l'accent circonflexe", "le tréma"],
+      "answer": "l'accent grave",
+      "explanation": "è = accent grave, son /ɛ/ comme dans « bed »."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le bon mot.",
+      "hint": "Complete with the correct word.",
+      "text": "___ habites-tu ? Je vais ___ Paris. Thé ___ café ?",
+      "blanks": [
+        { "options": ["Où", "Ou"], "answer": "Où" },
+        { "options": ["à", "a"], "answer": "à" },
+        { "options": ["où", "ou"], "answer": "ou" }
+      ],
+      "explanation": "où = where, ou = or ; à = to/at, a = has. L'accent change le sens !"
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la lettre et le nom de l'accent.",
+      "hint": "Match the letter with the name of the accent.",
+      "pairs": [
+        { "left": "é", "right": "accent aigu" },
+        { "left": "ê", "right": "accent circonflexe" },
+        { "left": "ë", "right": "tréma" },
+        { "left": "ç", "right": "cédille" }
+      ],
+      "explanation": "é aigu (café), ê circonflexe (forêt), ë tréma (Noël), ç cédille (garçon)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez aux questions.",
+      "hint": "Listen and answer the questions.",
+      "audio": "Le maïs est jaune. Noël est en décembre.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Phrase 1 : quel mot entendez-vous ?",
+          "options": ["maïs", "mais"],
+          "answer": "maïs",
+          "explanation": "On entend « ma-ees » : deux sons séparés → tréma. maïs = corn ; mais = but."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Phrase 2 : comment s'écrit le premier mot ?",
+          "options": ["Noël", "Noel", "Nöel"],
+          "answer": "Noël",
+          "explanation": "« no-EL » : le tréma est sur le e pour séparer o et e."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la note et répondez aux questions.",
+      "hint": "Read the note and answer the questions.",
+      "document": {
+        "kind": "note",
+        "body": "Paul,\nJe vais à l'hôtel avec mon père.\nLe gâteau est sur la table.\nLéa"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Où va Léa ?",
+          "options": ["À l'hôtel", "À l'hôpital", "À l'école"],
+          "answer": "À l'hôtel",
+          "explanation": "« Je vais à l'hôtel avec mon père. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Dans la note, « sur » veut dire…",
+          "options": ["on", "sure", "there"],
+          "answer": "on",
+          "explanation": "sur = on (sur la table). sûr (avec accent) = sure."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message",
+      "prompt": "Écrivez une petite note à un ami. Utilisez au moins 4 mots avec un accent : école, café, père, mère, forêt, Noël, garçon, français, à, où.",
+      "model": "Salut Marc ! Je vais à l'école avec mon père. Après, on va au café. Où est ta mère ? Le garçon parle français. Léa",
+      "checklist": [
+        "J'écris au moins 4 mots avec un accent.",
+        "Je mets le bon accent : é, è, ê, ë ou ç.",
+        "Je ne confonds pas à / a et où / ou."
+      ]
+    }
+  ]
+}

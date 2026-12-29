@@ -1,0 +1,112 @@
+{
+  "lesson": "aller-venir-countries",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec du, de, d' ou des.",
+      "hint": "Complete with du, de, d' or des.",
+      "text": "Je viens ___ Canada. Elle vient ___ Inde. Ils viennent ___ États-Unis.",
+      "blanks": [
+        { "options": ["du", "de", "d'", "des"], "answer": "du" },
+        { "options": ["du", "de", "d'", "des"], "answer": "d'" },
+        { "options": ["du", "de", "d'", "des"], "answer": "des" }
+      ],
+      "explanation": "le Canada → du ; l'Inde (féminin, voyelle) → d' ; les États-Unis → des."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Vous venez ___ Japon ?",
+      "options": ["du", "de", "au", "des"],
+      "answer": "du",
+      "explanation": "le Japon est masculin → venir du Japon."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Mes", "amis", "viennent", "du", "Portugal."],
+      "explanation": "venir du + pays masculin : le Portugal → du Portugal."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour madame ! Vous venez d'où ?" },
+        { "speaker": "B", "text": "Je viens du Brésil, de Rio." },
+        { "speaker": "A", "text": "Et vous allez où ?" },
+        { "speaker": "B", "text": "Je vais en Italie, à Rome." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La femme vient…",
+          "options": ["du Brésil", "du Portugal", "d'Italie"],
+          "answer": "du Brésil",
+          "explanation": "« Je viens du Brésil, de Rio. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Elle va…",
+          "options": ["en Italie", "au Brésil", "en France"],
+          "answer": "en Italie",
+          "explanation": "« Je vais en Italie, à Rome. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Sara",
+        "to": "Léo",
+        "subject": "Mes amis",
+        "body": "Salut Léo !\nMes amis arrivent demain. Kenji vient du Japon et Maria vient du Mexique. Lisa vient des Pays-Bas. Samedi, nous allons tous en Belgique, à Bruxelles !\nBises,\nSara"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Maria vient…",
+          "options": ["du Mexique", "du Japon", "des Pays-Bas"],
+          "answer": "du Mexique",
+          "explanation": "« Maria vient du Mexique. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Samedi, les amis vont en Suisse.",
+          "answer": "faux",
+          "explanation": "« Samedi, nous allons tous en Belgique. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Kenji parle français.",
+          "answer": "nsp",
+          "explanation": "Le message ne parle pas des langues."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur demande : « Vous venez d'où ? Et vous allez où en vacances ? » Répondez avec un pays et une ville.",
+      "model": "Je viens d'Inde, de Mumbai. J'habite à Delhi. En vacances, je vais en France, à Paris. Après, je vais aux Pays-Bas.",
+      "checklist": [
+        "J'utilise venir + du / de / d' / des + pays.",
+        "J'utilise aller + au / en / aux + pays.",
+        "J'utilise à (aller) et de (venir) avec une ville.",
+        "Je conjugue bien : je viens, je vais."
+      ]
+    }
+  ]
+}

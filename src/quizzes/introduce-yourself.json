@@ -1,0 +1,119 @@
+{
+  "lesson": "introduce-yourself",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Quel ___ avez-vous ? — J'ai trente ans.",
+      "options": ["âge", "nom", "prénom", "profession"],
+      "answer": "âge",
+      "explanation": "Quel âge avez-vous ? → J'ai … ans (avec avoir !)."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la question et la réponse.",
+      "hint": "Match the question with the answer.",
+      "pairs": [
+        { "left": "Quelle est votre nationalité ?", "right": "Je suis indienne." },
+        { "left": "Quel est votre état civil ?", "right": "Je suis célibataire." },
+        { "left": "Quelle est votre profession ?", "right": "Je suis ingénieur." }
+      ],
+      "explanation": "nationalité → indien(ne) ; état civil → célibataire, marié(e)… ; profession → ingénieur, professeur…"
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour. Quel est votre prénom ?" },
+        { "speaker": "B", "text": "Mon prénom est Marie." },
+        { "speaker": "A", "text": "Quelle est votre profession ?" },
+        { "speaker": "B", "text": "Je suis étudiante. Je parle anglais et français." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quelle est la profession de Marie ?",
+          "options": ["Étudiante", "Professeure", "Ingénieure"],
+          "answer": "Étudiante",
+          "explanation": "« Je suis étudiante. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Marie parle…",
+          "options": ["anglais et français", "hindi et français", "hindi et anglais"],
+          "answer": "anglais et français",
+          "explanation": "« Je parle anglais et français. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le courriel et répondez aux questions.",
+      "hint": "Read the email and answer the questions.",
+      "document": {
+        "kind": "email",
+        "from": "Anjali Sharma",
+        "to": "École de langues",
+        "subject": "Cours de français",
+        "body": "Bonjour,\nJe m'appelle Anjali Sharma. Je suis indienne et j'habite à Bangalore. Je suis ingénieure. J'apprends le français pour mon travail. Mes loisirs sont la musique et le sport.\nMerci,\nAnjali Sharma"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Anjali est française.",
+          "answer": "faux",
+          "explanation": "« Je suis indienne. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Pourquoi Anjali apprend-elle le français ?",
+          "options": ["Pour son travail", "Pour voyager", "Pour la musique"],
+          "answer": "Pour son travail",
+          "explanation": "« J'apprends le français pour mon travail. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Anjali est mariée.",
+          "answer": "nsp",
+          "explanation": "Le courriel ne parle pas de son état civil."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez la présentation et complétez la fiche.",
+      "hint": "Read the introduction and fill in the form.",
+      "document": {
+        "kind": "text",
+        "body": "Bonjour ! Je m'appelle Lucas Martin. J'ai 25 ans. Je suis français. J'habite à Lyon, au 12, rue Victor Hugo. Je suis étudiant. J'aime la musique."
+      },
+      "fields": [
+        { "label": "Nom", "accept": ["Martin"] },
+        { "label": "Nationalité", "accept": ["français"] },
+        { "label": "Ville", "accept": ["Lyon"] }
+      ],
+      "explanation": "Nom = Martin (Lucas est le prénom) ; nationalité = français ; ville = Lyon."
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "Présentez-vous à l'examinateur : nom, âge, nationalité, ville, profession et loisirs.",
+      "model": "Bonjour ! Je m'appelle Riya Patel. J'ai vingt-six ans. Je suis indienne. J'habite à Bangalore. Je suis ingénieure. J'apprends le français pour voyager. J'aime la musique et le sport.",
+      "checklist": [
+        "Je dis mon nom : Je m'appelle… / Mon nom est…",
+        "Je dis mon âge avec avoir : J'ai … ans.",
+        "Je dis ma nationalité et ma profession avec être (masculin / féminin).",
+        "Je dis où j'habite : J'habite à + ville."
+      ]
+    }
+  ]
+}

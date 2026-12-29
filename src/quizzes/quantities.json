@@ -1,0 +1,111 @@
+{
+  "lesson": "quantities",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "J'achète une bouteille ___ huile.",
+      "options": ["de", "d'", "de l'", "du"],
+      "answer": "d'",
+      "explanation": "Après une quantité, on utilise de (sans article). Devant une voyelle : de → d' (une bouteille d'huile)."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez la quantité et le produit.",
+      "hint": "Match the quantity with the product.",
+      "pairs": [
+        { "left": "un paquet de", "right": "pâtes" },
+        { "left": "un pot de", "right": "moutarde" },
+        { "left": "un morceau de", "right": "fromage" }
+      ],
+      "explanation": "un paquet de pâtes, un pot de moutarde, un morceau de fromage (comme dans la leçon)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour madame, vous désirez ?" },
+        { "speaker": "B", "text": "Bonjour. Je voudrais un paquet de pâtes, deux baguettes et un litre de lait, s'il vous plaît." },
+        { "speaker": "A", "text": "Voilà. Ça fait douze euros." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "La femme achète…",
+          "options": ["deux baguettes", "une baguette", "trois baguettes"],
+          "answer": "deux baguettes",
+          "explanation": "« Je voudrais … deux baguettes. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Combien de lait ?",
+          "options": ["un litre", "un demi-litre", "une bouteille de deux litres"],
+          "answer": "un litre",
+          "explanation": "« un litre de lait »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la liste de courses et répondez aux questions.",
+      "hint": "Read the shopping list and answer the questions.",
+      "document": {
+        "kind": "note",
+        "title": "Liste de courses",
+        "body": "Pour samedi :\n- 1 kilo de pommes\n- 1 bouteille d'huile\n- 300 grammes de fromage\n- 2 paquets de pâtes\n- 1 pot de moutarde\nEt du pain, s'il te plaît !\nMaman"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Combien de fromage faut-il acheter ?",
+          "options": ["300 grammes", "1 kilo", "un morceau"],
+          "answer": "300 grammes",
+          "explanation": "« 300 grammes de fromage »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Maman veut deux bouteilles d'huile.",
+          "answer": "faux",
+          "explanation": "Elle veut une bouteille d'huile et deux paquets de pâtes."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez le texte et complétez le ticket de caisse.",
+      "hint": "Read the text and complete the receipt.",
+      "document": {
+        "kind": "text",
+        "body": "Au marché, Paul achète un kilo de tomates, une bouteille de vinaigre et un morceau de cantal."
+      },
+      "fields": [
+        { "label": "Tomates", "accept": ["un kilo", "1 kilo", "1 kg", "un kilo de tomates", "1 kilo de tomates", "1 kg de tomates"] },
+        { "label": "Vinaigre", "accept": ["une bouteille", "1 bouteille", "une bouteille de vinaigre", "1 bouteille de vinaigre"] },
+        { "label": "Cantal", "accept": ["un morceau", "1 morceau", "un morceau de cantal", "1 morceau de cantal"] }
+      ],
+      "explanation": "un kilo de tomates, une bouteille de vinaigre, un morceau de cantal."
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Dialogue simulé",
+      "hint": "Role-play",
+      "prompt": "Vous êtes au supermarché ou à l'épicerie. Saluez le vendeur et demandez 4 ou 5 produits avec une quantité. Demandez le prix.",
+      "model": "Bonjour monsieur ! Je voudrais une bouteille d'huile, un paquet de pâtes, un pot de moutarde, deux baguettes et 100 grammes de fromage, s'il vous plaît. Ça fait combien ? Merci, au revoir !",
+      "checklist": [
+        "Je salue le vendeur.",
+        "J'utilise « Je voudrais… ».",
+        "J'utilise une quantité + de / d' (une bouteille d'huile, un paquet de pâtes…).",
+        "Je demande le prix (Ça fait combien ?).",
+        "Je dis merci et au revoir."
+      ]
+    }
+  ]
+}

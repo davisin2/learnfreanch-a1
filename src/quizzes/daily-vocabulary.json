@@ -1,0 +1,98 @@
+{
+  "lesson": "daily-vocabulary",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "J'ai soif. Un ___ d'eau, s'il vous plaît.",
+      "options": ["verre", "couteau", "lit", "savon"],
+      "answer": "verre",
+      "explanation": "On boit l'eau dans un verre (glass)."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le mot français et sa traduction.",
+      "hint": "Match the French word with its translation.",
+      "pairs": [
+        { "left": "la poubelle", "right": "dustbin" },
+        { "left": "l'oreiller", "right": "pillow" },
+        { "left": "la clé", "right": "key" },
+        { "left": "l'éponge", "right": "sponge" }
+      ],
+      "explanation": "Revoyez les objets de la maison et de la cuisine."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez la phrase.",
+      "hint": "Complete the sentence.",
+      "text": "Dans la salle de bain, il y a ___ et ___.",
+      "blanks": [
+        { "options": ["la douche", "le canapé", "le four"], "answer": "la douche" },
+        { "options": ["le lit", "la serviette", "la casserole"], "answer": "la serviette" }
+      ],
+      "explanation": "La douche et la serviette sont dans la salle de bain ; le four et la casserole sont dans la cuisine."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez à la question.",
+      "hint": "Listen to the dialogue and answer the question.",
+      "audio": [
+        { "speaker": "A", "text": "Bonjour Paul ! Comment allez-vous ?" },
+        { "speaker": "B", "text": "Je vais bien, merci. Mais j'ai faim !" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Comment va Paul ?",
+          "options": ["Il va bien, mais il a faim.", "Il va bien, mais il a soif.", "Il ne sait pas."],
+          "answer": "Il va bien, mais il a faim.",
+          "explanation": "« Je vais bien, merci. Mais j'ai faim ! »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le message et répondez aux questions.",
+      "hint": "Read the message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Léa",
+        "body": "Salut Tom ! Je suis au marché. Dans mon panier, il y a trois assiettes, des verres, une poêle et deux serviettes. À bientôt ! Léa"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Combien d'assiettes y a-t-il dans le panier ?",
+          "options": ["deux", "trois", "quatre"],
+          "answer": "trois",
+          "explanation": "« trois assiettes »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Léa est à la maison.",
+          "answer": "faux",
+          "explanation": "« Je suis au marché. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Entretien dirigé",
+      "hint": "Guided interview",
+      "prompt": "L'examinateur demande : « Qu'est-ce qu'il y a dans votre cuisine ? » Citez 5 ou 6 objets.",
+      "model": "Dans ma cuisine, il y a une table, un réfrigérateur et un four. Il y a aussi des assiettes, des verres, des tasses et une casserole.",
+      "checklist": [
+        "J'utilise « il y a ».",
+        "Je cite au moins 5 objets de la cuisine.",
+        "J'utilise le bon article (un, une, des)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "lesson": "recent-past-near-future",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec venir ou aller au présent.",
+      "hint": "Complete with venir or aller in the present tense.",
+      "text": "Je ___ de manger. Ce soir, elle ___ regarder un film. Ils ___ de partir.",
+      "blanks": [
+        { "options": ["viens", "vais", "vient"], "answer": "viens" },
+        { "options": ["vient", "va", "vas"], "answer": "va" },
+        { "options": ["vont", "viennent", "venez"], "answer": "viennent" }
+      ],
+      "explanation": "Passé récent : venir + de + infinitif (je viens de, ils viennent de). Futur proche : aller + infinitif (elle va)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Le train ___ partir dans cinq minutes.",
+      "options": ["va", "vient de", "viens de", "vais"],
+      "answer": "va",
+      "explanation": "« dans cinq minutes » = le futur → futur proche : le train va partir."
+    },
+    {
+      "type": "truefalse",
+      "section": "langue",
+      "instruction": "Vrai ou faux ?",
+      "hint": "True or false?",
+      "statement": "« Je viens de manger » veut dire « I am going to eat ».",
+      "answer": "faux",
+      "explanation": "Je viens de manger = I have just eaten (passé récent). I am going to eat = Je vais manger."
+    },
+    {
+      "type": "order",
+      "section": "langue",
+      "instruction": "Remettez les mots dans l'ordre.",
+      "hint": "Put the words in the right order.",
+      "words": ["Nous", "allons", "visiter", "Paris", "demain."],
+      "explanation": "Futur proche : sujet + aller (au présent) + infinitif."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Allô Marie, tu es où ?" },
+        { "speaker": "B", "text": "Je viens d'arriver à la gare." },
+        { "speaker": "A", "text": "Super ! Qu'est-ce que tu vas faire maintenant ?" },
+        { "speaker": "B", "text": "Je vais prendre un taxi et je vais aller à l'hôtel." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Marie…",
+          "options": ["vient d'arriver à la gare", "va arriver à la gare", "va prendre le train"],
+          "answer": "vient d'arriver à la gare",
+          "explanation": "« Je viens d'arriver à la gare » : c'est le passé récent."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Maintenant, Marie va prendre…",
+          "options": ["un taxi", "le bus", "le métro"],
+          "answer": "un taxi",
+          "explanation": "« Je vais prendre un taxi. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le SMS et répondez aux questions.",
+      "hint": "Read the text message and answer the questions.",
+      "document": {
+        "kind": "sms",
+        "from": "Sarah",
+        "body": "Coucou Tom ! Je viens de finir mon travail. Ce soir, je vais regarder le match de football chez Julien. Tu viens avec nous ? On va manger une pizza ! Sarah"
+      },
+      "questions": [
+        {
+          "type": "truefalse",
+          "statement": "Sarah vient de finir son travail.",
+          "answer": "vrai",
+          "explanation": "« Je viens de finir mon travail. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Ce soir, Sarah va…",
+          "options": ["regarder un match chez Julien", "jouer au football", "travailler chez Julien"],
+          "answer": "regarder un match chez Julien",
+          "explanation": "« Ce soir, je vais regarder le match de football chez Julien. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Tom va venir chez Julien.",
+          "answer": "nsp",
+          "explanation": "Sarah pose la question, mais on ne connaît pas la réponse de Tom."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Posez des questions à l'examinateur et répondez : qu'est-ce que vous venez de faire ? Qu'est-ce que vous allez faire ce soir et ce week-end ?",
+      "model": "— Qu'est-ce que tu viens de faire ? — Je viens de finir mon cours de français. — Et ce soir ? — Ce soir, je vais préparer le dîner et je vais regarder un film. Ce week-end, je vais visiter un musée avec ma sœur.",
+      "checklist": [
+        "J'utilise venir de + infinitif pour une action qui vient de finir.",
+        "J'utilise aller + infinitif pour une action future.",
+        "Je conjugue venir et aller au présent (je viens, je vais).",
+        "Je pose au moins une question."
+      ]
+    }
+  ]
+}

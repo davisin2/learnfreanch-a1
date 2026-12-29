@@ -1,0 +1,125 @@
+{
+  "lesson": "numbers",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "70 = ?",
+      "options": ["soixante-dix", "sept-dix", "soixante-douze", "soixante et dix"],
+      "answer": "soixante-dix",
+      "explanation": "70 = 60 + 10 → soixante-dix (avec un trait d'union)."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le nombre et son écriture en lettres.",
+      "hint": "Match the number with how it is written in words.",
+      "pairs": [
+        { "left": "21", "right": "vingt et un" },
+        { "left": "71", "right": "soixante et onze" },
+        { "left": "80", "right": "quatre-vingts" }
+      ],
+      "explanation": "21 et 71 prennent « et » ; 80 = 4 × 20 → quatre-vingts (avec un s)."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "1995 se dit…",
+      "options": [
+        "mille neuf cent quatre-vingt-quinze",
+        "mille neuf cent quatre-vingt-cinq",
+        "mille neuf cent soixante-quinze"
+      ],
+      "answer": "mille neuf cent quatre-vingt-quinze",
+      "explanation": "1995 = mille + neuf cent + quatre-vingt-quinze (80 + 15)."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Quel est votre numéro de téléphone ?" },
+        { "speaker": "B", "text": "C'est le zéro six, quarante-cinq, soixante-douze, dix-huit, quatre-vingt-dix." },
+        { "speaker": "A", "text": "Merci. Et quel âge avez-vous ?" },
+        { "speaker": "B", "text": "J'ai trente-quatre ans." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Quel est le numéro de téléphone ?",
+          "options": ["06 45 72 18 90", "06 45 62 18 90", "06 45 72 18 80"],
+          "answer": "06 45 72 18 90",
+          "explanation": "soixante-douze = 72 ; quatre-vingt-dix = 90."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Quel âge a la personne B ?",
+          "options": ["34 ans", "44 ans", "24 ans"],
+          "answer": "34 ans",
+          "explanation": "« J'ai trente-quatre ans. » trente = 30."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez l'annonce et répondez aux questions.",
+      "hint": "Read the ad and answer the questions.",
+      "document": {
+        "kind": "ad",
+        "title": "À vendre",
+        "body": "Vélo bleu, très bon état : 85 €.\nAppelez Marc au 07 93 15 60 71."
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Le vélo coûte…",
+          "options": ["quatre-vingt-cinq euros", "soixante-quinze euros", "quatre-vingt-quinze euros"],
+          "answer": "quatre-vingt-cinq euros",
+          "explanation": "85 = quatre-vingt-cinq (80 + 5)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Le numéro de Marc commence par…",
+          "options": ["zéro sept, quatre-vingt-treize", "zéro sept, soixante-treize", "zéro sept, quatre-vingt-trois"],
+          "answer": "zéro sept, quatre-vingt-treize",
+          "explanation": "93 = quatre-vingt-treize (80 + 13)."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "section": "production-ecrite",
+      "instruction": "Lisez et complétez la fiche en chiffres.",
+      "hint": "Read and fill in the form with digits.",
+      "document": {
+        "kind": "text",
+        "body": "Je m'appelle Sophie Leroy. J'ai vingt-huit ans. Je suis née en mille neuf cent quatre-vingt-dix-huit. J'habite au soixante-dix-sept, rue de Paris, à Lille."
+      },
+      "fields": [
+        { "label": "Âge", "accept": ["28", "28 ans"] },
+        { "label": "Année de naissance", "accept": ["1998"] },
+        { "label": "Numéro de la rue", "accept": ["77"] }
+      ],
+      "explanation": "vingt-huit = 28 ; quatre-vingt-dix-huit = 98 → 1998 ; soixante-dix-sept = 77."
+    },
+    {
+      "type": "practice",
+      "section": "production-orale",
+      "instruction": "Échange d'informations",
+      "hint": "Information exchange",
+      "prompt": "Posez des questions à un(e) camarade : son âge, son année de naissance et son numéro de téléphone. Répondez aussi à ses questions.",
+      "model": "Quel âge avez-vous ? — J'ai trente et un ans. Vous êtes né en quelle année ? — En mille neuf cent quatre-vingt-quinze. Quel est votre numéro de téléphone ? — C'est le zéro six, soixante-dix-huit, quarante-deux, quatre-vingt-onze, zéro cinq.",
+      "checklist": [
+        "Je dis les nombres de 70 à 99 correctement (soixante-dix…, quatre-vingts…).",
+        "Je dis les années avec « mille » (ou « deux mille »).",
+        "Je dis le numéro de téléphone deux chiffres par deux chiffres."
+      ]
+    }
+  ]
+}

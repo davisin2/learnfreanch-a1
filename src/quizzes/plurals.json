@@ -1,0 +1,96 @@
+{
+  "lesson": "plurals",
+  "questions": [
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "un cheval → des ___",
+      "options": ["chevals", "chevaux", "chevaus", "chevauxs"],
+      "answer": "chevaux",
+      "explanation": "Les mots en -al font leur pluriel en -aux : un cheval → des chevaux."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec le bon pluriel.",
+      "hint": "Complete with the correct plural.",
+      "text": "J'ai deux ___ et trois ___.",
+      "blanks": [
+        { "options": ["cadeaus", "cadeaux", "cadeau"], "answer": "cadeaux" },
+        { "options": ["journals", "journaux", "journal"], "answer": "journaux" }
+      ],
+      "explanation": "-eau → -eaux (cadeaux) ; -al → -aux (journaux)."
+    },
+    {
+      "type": "match",
+      "section": "langue",
+      "instruction": "Associez le singulier et le pluriel.",
+      "hint": "Match the singular with the plural.",
+      "pairs": [
+        { "left": "un œil", "right": "des yeux" },
+        { "left": "un bus", "right": "des bus" },
+        { "left": "un jeu", "right": "des jeux" },
+        { "left": "un hôpital", "right": "des hôpitaux" }
+      ],
+      "explanation": "œil → yeux (irrégulier) ; -s ne change pas ; -eu → -eux ; -al → -aux."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez et répondez à la question.",
+      "hint": "Listen and answer the question.",
+      "audio": "Dans la classe, il y a dix étudiants, vingt chaises et deux tableaux.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Combien de chaises y a-t-il dans la classe ?",
+          "options": ["dix", "vingt", "deux"],
+          "answer": "vingt",
+          "explanation": "« vingt chaises » : dix, ce sont les étudiants ; deux, les tableaux."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez le document et répondez aux questions.",
+      "hint": "Read the document and answer the questions.",
+      "document": {
+        "kind": "note",
+        "title": "Liste pour l'école",
+        "body": "Pour lundi :\n- deux cahiers\n- trois crayons\n- une gomme\n- des stylos\nMerci !\nMadame Martin"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Combien de crayons sont sur la liste ?",
+          "options": ["un", "deux", "trois"],
+          "answer": "trois",
+          "explanation": "« trois crayons »."
+        },
+        {
+          "type": "truefalse",
+          "statement": "Il y a deux gommes sur la liste.",
+          "answer": "faux",
+          "explanation": "Il y a « une gomme » (singulier)."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message",
+      "prompt": "Décrivez votre salle de classe ou votre bureau (40 mots environ). Utilisez des nombres et des pluriels.",
+      "model": "Dans ma classe, il y a vingt étudiants et un professeur. Il y a dix tables, vingt chaises, deux tableaux et trois fenêtres. Sur les tables, il y a des livres, des cahiers et des stylos. Il y a aussi deux ordinateurs.",
+      "checklist": [
+        "J'utilise « il y a ».",
+        "J'ajoute un -s au pluriel (des livres, des chaises).",
+        "J'utilise au moins un pluriel en -x (tableaux, bureaux, jeux).",
+        "J'utilise « des » devant les noms au pluriel."
+      ]
+    }
+  ]
+}

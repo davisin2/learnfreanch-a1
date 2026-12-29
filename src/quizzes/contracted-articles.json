@@ -1,0 +1,113 @@
+{
+  "lesson": "contracted-articles",
+  "questions": [
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec au, à la, à l' ou aux.",
+      "hint": "Complete with au, à la, à l' or aux.",
+      "text": "Je parle ___ professeur. Il téléphone ___ mère. Nous allons ___ école.",
+      "blanks": [
+        { "options": ["au", "à la", "à l'", "aux"], "answer": "au" },
+        { "options": ["au", "à la", "à l'", "aux"], "answer": "à la" },
+        { "options": ["au", "à la", "à l'", "aux"], "answer": "à l'" }
+      ],
+      "explanation": "à + le professeur = au ; à + la mère = à la ; à + l'école = à l'."
+    },
+    {
+      "type": "fill",
+      "section": "langue",
+      "instruction": "Complétez avec du, de la, de l' ou des.",
+      "hint": "Complete with du, de la, de l' or des.",
+      "text": "Le livre ___ garçon est intéressant. La chambre ___ enfants est grande.",
+      "blanks": [
+        { "options": ["du", "de la", "de l'", "des"], "answer": "du" },
+        { "options": ["du", "de la", "de l'", "des"], "answer": "des" }
+      ],
+      "explanation": "de + le garçon = du ; de + les enfants = des."
+    },
+    {
+      "type": "mcq",
+      "section": "langue",
+      "instruction": "Choisissez la bonne réponse.",
+      "hint": "Choose the correct answer.",
+      "prompt": "Il donne des fleurs ___ filles.",
+      "options": ["aux", "des", "à les", "à la"],
+      "answer": "aux",
+      "explanation": "donner à quelqu'un : à + les filles = aux. On ne dit jamais « à les »."
+    },
+    {
+      "type": "listening",
+      "section": "oral",
+      "instruction": "Écoutez le dialogue et répondez aux questions.",
+      "hint": "Listen to the dialogue and answer the questions.",
+      "audio": [
+        { "speaker": "A", "text": "Où vas-tu ?" },
+        { "speaker": "B", "text": "Je vais au supermarché. Et après, je vais à la bibliothèque." }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "D'abord, il va…",
+          "options": ["au supermarché", "au cinéma", "à l'école"],
+          "answer": "au supermarché",
+          "explanation": "« Je vais au supermarché. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Après, il va…",
+          "options": ["à la bibliothèque", "au parc", "à l'hôpital"],
+          "answer": "à la bibliothèque",
+          "explanation": "« Après, je vais à la bibliothèque. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "section": "ecrits",
+      "instruction": "Lisez la note et répondez aux questions.",
+      "hint": "Read the note and answer the questions.",
+      "document": {
+        "kind": "note",
+        "from": "Maman",
+        "body": "Salut les enfants !\nJe suis au bureau jusqu'à 18 heures. Papa est à l'hôpital avec mamie.\nLucas, tu dois téléphoner au professeur de musique.\nCe soir, nous mangeons au restaurant de l'hôtel.\nBisous, Maman"
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "Où est Maman ?",
+          "options": ["Au bureau", "À l'hôpital", "Au restaurant"],
+          "answer": "Au bureau",
+          "explanation": "« Je suis au bureau jusqu'à 18 heures. »"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Lucas doit téléphoner…",
+          "options": ["au professeur de musique", "à la mère", "aux enfants"],
+          "answer": "au professeur de musique",
+          "explanation": "« Lucas, tu dois téléphoner au professeur de musique. »"
+        },
+        {
+          "type": "truefalse",
+          "statement": "Ce soir, la famille mange à la maison.",
+          "answer": "faux",
+          "explanation": "« Nous mangeons au restaurant de l'hôtel. »"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "section": "production-ecrite",
+      "instruction": "Message court",
+      "hint": "Short message (40–50 words)",
+      "prompt": "Écrivez une note à votre colocataire (40 à 50 mots). Dites où vous allez aujourd'hui et à qui vous téléphonez ou parlez.",
+      "model": "Salut Marc ! Ce matin, je vais à l'école. À midi, je vais au supermarché et à la banque. Après, je téléphone au médecin et je parle aux voisins. Le livre du professeur est à toi ? Ce soir, je vais au cinéma. À plus, Julie",
+      "checklist": [
+        "J'utilise au, à la, à l' et aux.",
+        "J'utilise du, de la, de l' ou des (le livre du professeur).",
+        "Je regarde le genre et le nombre du nom.",
+        "J'écris 40 à 50 mots avec une salutation et une signature."
+      ]
+    }
+  ]
+}
