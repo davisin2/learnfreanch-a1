@@ -3,7 +3,7 @@
 A React (Vite) website for French A1 course notes: 44 lessons arranged from **Easy → Medium → Hard**,
 with DELF A1-style quizzes, a mock DELF A1 exam, progress tracking, search and dark mode.
 
-📍 Live site: https://davisin2.github.io/learnfreanch-a1/
+📍 Live site: https://davisin2.github.io/learnfrench-a1/
 🗺️ Course roadmap & reference: [ROADMAP.md](./ROADMAP.md)
 
 ## Run locally
